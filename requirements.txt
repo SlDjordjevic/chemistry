@@ -1,0 +1,32 @@
+# Chemistry Web App — Complete Requirements
+# Python 3.10+
+
+# ===== BACKEND (FastAPI Server) =====
+fastapi==0.115.0
+uvicorn[standard]==0.31.0
+pydantic==2.9.2
+
+# ===== DATABASE =====
+psycopg2-binary==2.9.9
+
+# ===== Configuration =====
+python-dotenv==1.0.1
+
+# ===== Scripts (seed, reporting, testing) =====
+# Scripts use:
+# - Standard library: json, sys, pathlib, collections, urllib
+# - External: psycopg2, python-dotenv (already listed above)
+
+# ===== Development & Testing (Optional) =====
+pytest==7.4.3
+httpx==0.27.0
+
+# ===== Notes =====
+# - Frontend (React/Vite): see frontend/package.json
+# - Database: PostgreSQL 14+ required separately
+# - Scripts:
+#   - db/seed.py: loads elements and compounds into database
+#   - scripts/unify_and_expand_compounds.py: merges and expands compound datasets
+#   - scripts/school_coverage_report.py: generates coverage reports
+#   - scripts/api_smoke_test.py: validates API endpoints
+

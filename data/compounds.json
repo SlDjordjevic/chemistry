@@ -1,0 +1,5325 @@
+[
+  {
+    "formula": "(NH4)2CO3",
+    "name": "Ammonium Carbonate",
+    "name_sr": "Amonijum Karbonat",
+    "composition": {
+      "N": 2,
+      "H": 8,
+      "C": 1,
+      "O": 3
+    },
+    "description": "Nestabilna amonijumova so.",
+    "uses": "Prehrambena i hemijska industrija.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Ammonium_carbonate",
+    "tags": [
+      "so",
+      "neorganska"
+    ],
+    "school": true,
+    "school_level": "Srednji"
+  },
+  {
+    "formula": "(NH4)2SO4",
+    "name": "Ammonium Sulfate",
+    "name_sr": "Amonijum Sulfat",
+    "composition": {
+      "N": 2,
+      "H": 8,
+      "S": 1,
+      "O": 4
+    },
+    "description": "Često korišćeno azotno-sumporno đubrivo.",
+    "uses": "Poljoprivreda.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Ammonium_sulfate",
+    "tags": [
+      "so",
+      "fertilizer",
+      "neorganska"
+    ],
+    "school": true,
+    "school_level": "Srednji"
+  },
+  {
+    "formula": "AgBr",
+    "name": "Silver Bromide",
+    "name_sr": "Srebro Bromid",
+    "composition": {
+      "Ag": 1,
+      "Br": 1
+    },
+    "description": "Nerastvorna svetlo žuta so srebra.",
+    "uses": "Fotografske emulzije.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Silver_bromide",
+    "tags": [
+      "so",
+      "neorganska"
+    ],
+    "school": true,
+    "school_level": "Srednji"
+  },
+  {
+    "formula": "AgCl",
+    "name": "Silver Chloride",
+    "name_sr": "Srebro Hlorid",
+    "composition": {
+      "Ag": 1,
+      "Cl": 1
+    },
+    "description": "Nerastvorna bela so srebra.",
+    "uses": "Fotografija, analitička hemija.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Silver_chloride",
+    "tags": [
+      "so",
+      "skola",
+      "neorganska"
+    ],
+    "school": true,
+    "school_level": "Srednji"
+  },
+  {
+    "formula": "AgI",
+    "name": "Silver Iodide",
+    "name_sr": "Srebro Jodid",
+    "composition": {
+      "Ag": 1,
+      "I": 1
+    },
+    "description": "Žuta nerastvorna so srebra.",
+    "uses": "Fotografija, veštačko zasejavanje oblaka.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Silver_iodide",
+    "tags": [
+      "so",
+      "neorganska"
+    ],
+    "school": true,
+    "school_level": "Srednji"
+  },
+  {
+    "formula": "AgNO3",
+    "name": "Silver Nitrate",
+    "name_sr": "Srebro Nitrat (Luna Caustica)",
+    "composition": {
+      "Ag": 1,
+      "N": 1,
+      "O": 3
+    },
+    "description": "Srebro nitrat je bezbojni ili bledo-žuti kristalni čvrst materijal, veoma rastvorni u vodi. Jedno od rastvornih srebro jedinjenja. Koristi se u fotografiji (silver bromid), kao antiseptik, u analitičkoj hemiji i medicini.",
+    "uses": "Fotografija (AgBr iz AgNO3), analitička hemija (titracija hlorida), medicina (lečenje infekcija, cauterizacija), srebro prevlake.",
+    "structure_description": "Jonska rešetka, Ag+ i NO3- joni",
+    "state_at_stp": "solid",
+    "color": "bela do žuta",
+    "melting_point_k": 483.65,
+    "boiling_point_k": 713.65,
+    "molar_mass": 169.873,
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Silver_nitrate",
+    "image_url": null,
+    "tags": [
+      "fotografija",
+      "medicina",
+      "jonska",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "Al(OH)3",
+    "name": "Aluminium Hydroxide",
+    "name_sr": "Aluminijum Hidroksid",
+    "composition": {
+      "Al": 1,
+      "O": 3,
+      "H": 3
+    },
+    "description": "Amfoterno jedinjenje aluminijuma.",
+    "uses": "Antacid, prečišćavanje vode.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Aluminium_hydroxide",
+    "tags": [
+      "amfoteran",
+      "neorganska"
+    ],
+    "school": true,
+    "school_level": "Srednji"
+  },
+  {
+    "formula": "Al2(SO4)3",
+    "name": "Aluminium Sulfate",
+    "name_sr": "Aluminijum Sulfat",
+    "composition": {
+      "Al": 2,
+      "S": 3,
+      "O": 12
+    },
+    "description": "Važna industrijska so aluminijuma.",
+    "uses": "Prečišćavanje vode, papirna industrija.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Aluminium_sulfate",
+    "tags": [
+      "so",
+      "neorganska"
+    ],
+    "school": true,
+    "school_level": "Srednji"
+  },
+  {
+    "formula": "Al2O3",
+    "name": "Aluminium Oxide",
+    "name_sr": "Aluminijum Oksid (Alumina)",
+    "composition": {
+      "Al": 2,
+      "O": 3
+    },
+    "description": "Aluminijum oksid (alumina) je bela kristalna čvrsta supstanca, veoma tvrda (tvrđina 9 po Mosh skali). Dijamant je jedini mineral tvrđi od korunda (α-Al2O3). Rubin i safir su kristali Al2O3 sa primesama metala. Visoka temperatura topljenja.",
+    "uses": "Brusilice i abrazivi, vatrostalni materijali, sinteza aluminijuma (Hall–Héroult proces), optička vlakna, dragulji (rubin, safir), keramika.",
+    "structure_description": "Korundna rešetka (hcp O2- sa 2/3 oktaedarskih mesta popunjenih Al3+)",
+    "state_at_stp": "solid",
+    "color": "bela do bezbojna",
+    "melting_point_k": 2345,
+    "boiling_point_k": 3250,
+    "molar_mass": 101.96,
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Aluminium_oxide",
+    "image_url": null,
+    "tags": [
+      "abraziv",
+      "keramika",
+      "dragulji",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "AlCl3",
+    "name": "Aluminium Chloride",
+    "name_sr": "Aluminijum Hlorid",
+    "composition": {
+      "Al": 1,
+      "Cl": 3
+    },
+    "description": "Važan Lewis kiselinski katalizator.",
+    "uses": "Organska sinteza (Friedel-Crafts).",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Aluminium_chloride",
+    "tags": [
+      "so",
+      "katalizator",
+      "neorganska"
+    ],
+    "school": true,
+    "school_level": "Srednji"
+  },
+  {
+    "formula": "ArF2",
+    "name": "Argon Difluoride",
+    "name_sr": "Argon Difluorid",
+    "composition": {
+      "Ar": 1,
+      "F": 2
+    },
+    "description": "Argon difluorid je nestabilno ali eksperimentalno potvrđeno jedinjenje argona. Sintetizovan 2000. snimanjem matrix-izolovanih molekula. Termodinamički nestabilan ali može biti izolovano pri niskim temperaturama u matriksu inertnog gasa. Dokazuje da ni argon nije potpuno inertan.",
+    "uses": "Hemijska istraživanja reaktivnosti plemenitih gasova, sinteza argonovih jedinjenja u eksperimentalnim uslovima, testiranje teorije.",
+    "structure_description": "Ugaona geometrija (bent) F-Ar-F, kontra od predviđenog linearnog",
+    "state_at_stp": "solid",
+    "color": "bezbojna",
+    "melting_point_k": null,
+    "boiling_point_k": null,
+    "molar_mass": 75.944,
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental_matrix",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Argon_compounds",
+    "image_url": null,
+    "tags": [
+      "plemeniti gas",
+      "halogenidum",
+      "matrix isolation",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "As2O3",
+    "name": "Arsenic Trioxide",
+    "name_sr": "Arsen(III) Oksid",
+    "composition": {
+      "As": 2,
+      "O": 3
+    },
+    "description": "Najpoznatiji oksid arsena.",
+    "uses": "Staklo, hemijska industrija.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Arsenic_trioxide",
+    "tags": [
+      "oksid",
+      "neorganska"
+    ],
+    "school": true,
+    "school_level": "Srednji"
+  },
+  {
+    "formula": "As2O5",
+    "name": "Arsenic Pentoxide",
+    "name_sr": "Arsen(V) Oksid",
+    "composition": {
+      "As": 2,
+      "O": 5
+    },
+    "description": "Viši oksid arsena.",
+    "uses": "Hemijska sinteza.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Arsenic_pentoxide",
+    "tags": [
+      "oksid",
+      "neorganska"
+    ],
+    "school": true,
+    "school_level": "Srednji"
+  },
+  {
+    "formula": "AsCl3",
+    "name": "Arsenic Trichloride",
+    "name_sr": "Arsen Trichlorid",
+    "composition": {
+      "As": 1,
+      "Cl": 3
+    },
+    "description": "Hlorid arsena.",
+    "uses": "Organska sinteza i laboratorije.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Arsenic_trichloride",
+    "tags": [
+      "halogenid",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "AsH3",
+    "name": "Arsine",
+    "name_sr": "Arsin",
+    "composition": {
+      "As": 1,
+      "H": 3
+    },
+    "description": "Toksični hidrid arsena.",
+    "uses": "Poluprovodnici.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Arsine",
+    "tags": [
+      "hidrid",
+      "toksičan",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "AuCl3",
+    "name": "Gold(III) Chloride",
+    "name_sr": "Zlato(III) Hlorid",
+    "composition": {
+      "Au": 1,
+      "Cl": 3
+    },
+    "description": "Zlato(III) hlorid (aurum trichloride) je tamno-crveni hlorid zlata u +3 oksidacionom stepenu. Rastvorljiv u vodi. Koristi se za zlatno pozlaćivanje elektronike i nakita, u fotografiji i medicinskim istraživanjima.",
+    "uses": "Elektro-pozlaćivanje, fotografija (Virage sistem za tono-toniranje srebrnih fotografija), sinteza zlato nanopartikula, katalizator.",
+    "structure_description": "Dimerni Au2Cl6 u čvrstom stanju, svaki Au u kvadratnoj ravni sa 4 Cl, Au-Au ≈ 3.24 Å",
+    "state_at_stp": "solid",
+    "color": "crvena",
+    "melting_point_k": 527.15,
+    "boiling_point_k": 528.15,
+    "molar_mass": 303.325,
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Gold(III)_chloride",
+    "image_url": null,
+    "tags": [
+      "zlato",
+      "pozlaćivanje",
+      "katalizator",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "BF3",
+    "name": "Boron Trifluoride",
+    "name_sr": "Bor Trifluorid",
+    "composition": {
+      "B": 1,
+      "F": 3
+    },
+    "description": "Bor trifluorid je bezbojni gas sa oštrim mirisom. Snažna Lewis kiselina — bor ima prazan p orbital koji prihvata elektrone. Visoko reaktivna supstanca koja se mora pažljivo rukovati. Ključni katalizator u organskoj i polimer hemiji.",
+    "uses": "Lewis kiselina katalizator u Friedel-Crafts rekcijama, Beckman prearranžiranju, polimerizaciji epoksida, sintezi farmaceutika i pesticida.",
+    "structure_description": "Trigono-planarna geometrija, sp2 B, ugao F-B-F = 120°, prazan 2p orbital na B",
+    "state_at_stp": "gas",
+    "color": "bezbojna",
+    "melting_point_k": 146.05,
+    "boiling_point_k": 172.65,
+    "molar_mass": 67.806,
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Boron_trifluoride",
+    "image_url": null,
+    "tags": [
+      "Lewis kiselina",
+      "katalizator",
+      "gas",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "Ba(OH)2",
+    "name": "Barium Hydroxide",
+    "name_sr": "Barijum Hidroksid",
+    "composition": {
+      "Ba": 1,
+      "O": 2,
+      "H": 2
+    },
+    "description": "Jaka baza koja se koristi u analitičkoj hemiji.",
+    "uses": "Laboratorijska hemija, neutralizacija.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Barium_hydroxide",
+    "tags": [
+      "baza",
+      "neorganska"
+    ],
+    "school": true,
+    "school_level": "Srednji"
+  },
+  {
+    "formula": "BaCl2",
+    "name": "Barium Chloride",
+    "name_sr": "Barijum Hlorid",
+    "composition": {
+      "Ba": 1,
+      "Cl": 2
+    },
+    "description": "Rastvorna so barijuma.",
+    "uses": "Analitička hemija, industrija.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Barium_chloride",
+    "tags": [
+      "so",
+      "neorganska"
+    ],
+    "school": true,
+    "school_level": "Srednji"
+  },
+  {
+    "formula": "BaO2",
+    "name": "Barium Peroxide",
+    "name_sr": "Barijum Peroksid",
+    "composition": {
+      "Ba": 1,
+      "O": 2
+    },
+    "description": "Peroksid barijuma.",
+    "uses": "Izvor vodonik-peroksida, oksidans.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Barium_peroxide",
+    "tags": [
+      "peroksid",
+      "neorganska"
+    ],
+    "school": true,
+    "school_level": "Srednji"
+  },
+  {
+    "formula": "BaSO4",
+    "name": "Barium Sulfate",
+    "name_sr": "Barijum Sulfat (Barit)",
+    "composition": {
+      "Ba": 1,
+      "S": 1,
+      "O": 4
+    },
+    "description": "Barijum sulfat je bela, nerastvorna čvrsta supstanca (mineral barit). Jedino rastvorljivo barijumovo jedinjenje je BaCl2 (toksično). Zbog nepropustnosti za X-zrake koristi se kao kontrastno sredstvo u medicinskom snimanju probavnog trakta.",
+    "uses": "Medicinska dijagnostika (barijumov obrok — X-ray kontrast), bijeli pigment (blanc fixe), boje, plastika, industrija nafte (bušotine).",
+    "structure_description": "Jonska rešetka, Ba2+ i SO4^2- joni, ortorombska kristalna struktura",
+    "state_at_stp": "solid",
+    "color": "bela",
+    "melting_point_k": 1618,
+    "boiling_point_k": null,
+    "molar_mass": 233.39,
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Barium_sulfate",
+    "image_url": null,
+    "tags": [
+      "mineral",
+      "X-ray kontrast",
+      "pigment",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "Be(OH)2",
+    "name": "Beryllium Hydroxide",
+    "name_sr": "Berilijum Hidroksid",
+    "composition": {
+      "Be": 1,
+      "O": 2,
+      "H": 2
+    },
+    "description": "Amfoterni hidroksid berilijuma.",
+    "uses": "Hemijska analiza.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Beryllium_hydroxide",
+    "tags": [
+      "amfoteran",
+      "neorganska"
+    ],
+    "school": true,
+    "school_level": "Srednji"
+  },
+  {
+    "formula": "Be3N2",
+    "name": "Beryllium Nitride",
+    "name_sr": "Berilijum Nitrid",
+    "composition": {
+      "Be": 3,
+      "N": 2
+    },
+    "description": "Nitrid berilijuma.",
+    "uses": "Materijali specijalne namene.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Beryllium_nitride",
+    "tags": [
+      "nitrid",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "BeCl2",
+    "name": "Beryllium Chloride",
+    "name_sr": "Berilijum Hlorid",
+    "composition": {
+      "Be": 1,
+      "Cl": 2
+    },
+    "description": "Hlorid berilijuma.",
+    "uses": "Hemijska sinteza.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Beryllium_chloride",
+    "tags": [
+      "so",
+      "neorganska"
+    ],
+    "school": true,
+    "school_level": "Srednji"
+  },
+  {
+    "formula": "BeO",
+    "name": "Beryllium Oxide",
+    "name_sr": "Berilijum Oksid",
+    "composition": {
+      "Be": 1,
+      "O": 1
+    },
+    "description": "Oksid berilijuma.",
+    "uses": "Keramika visoke provodnosti.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Beryllium_oxide",
+    "tags": [
+      "oksid",
+      "neorganska"
+    ],
+    "school": true,
+    "school_level": "Srednji"
+  },
+  {
+    "formula": "BeSO4",
+    "name": "Beryllium Sulfate",
+    "name_sr": "Berilijum Sulfat",
+    "composition": {
+      "Be": 1,
+      "S": 1,
+      "O": 4
+    },
+    "description": "Sulfat berilijuma.",
+    "uses": "Laboratorijska hemija.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Beryllium_sulfate",
+    "tags": [
+      "so",
+      "neorganska"
+    ],
+    "school": true,
+    "school_level": "Srednji"
+  },
+  {
+    "formula": "Bi2O3",
+    "name": "Bismuth(III) Oxide",
+    "name_sr": "Bizmut(III) Oksid",
+    "composition": {
+      "Bi": 2,
+      "O": 3
+    },
+    "description": "Najpoznatiji oksid bizmuta.",
+    "uses": "Keramika, staklo.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Bismuth(III)_oxide",
+    "tags": [
+      "oksid",
+      "neorganska"
+    ],
+    "school": true,
+    "school_level": "Srednji"
+  },
+  {
+    "formula": "C12H22O11",
+    "name": "Sucrose",
+    "name_sr": "Saharoza",
+    "composition": {
+      "C": 12,
+      "H": 22,
+      "O": 11
+    },
+    "description": "Disaharid poznat kao kuhinjski šećer.",
+    "uses": "Prehrana, biohemija, školska hemija.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Sucrose",
+    "tags": [
+      "secer",
+      "organska",
+      "skola"
+    ],
+    "school": true,
+    "school_level": "Srednji"
+  },
+  {
+    "formula": "C2H2",
+    "name": "Acetylene",
+    "name_sr": "Acetilen (Etin)",
+    "composition": {
+      "C": 2,
+      "H": 2
+    },
+    "description": "Acetilen je najjednostavniji alkin — neformalni gas sa trostrukom vezom između dva ugljenik atoma. Gorivi i veoma visoke temperature sagorevanja (oko 3500°C sa kiseonikom). Važan u organskoj sintezi i industrijskom zavarivanju.",
+    "uses": "Zavarivanje i sečenje metala, organska sinteza (PVC, plastika), sinteza vinilhlorid monomera.",
+    "structure_description": "Linearni molekul H-C≡C-H, sp hibridizacija, trostruka C-C veza",
+    "state_at_stp": "gas",
+    "color": "bezbojna",
+    "melting_point_k": 192.35,
+    "boiling_point_k": 189.35,
+    "molar_mass": 26.037,
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Acetylene",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Acetylene-3D-vdW.png/800px-Acetylene-3D-vdW.png",
+    "tags": [
+      "alkin",
+      "gorivo",
+      "organska",
+      "industrijska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "C2H4",
+    "name": "Ethylene",
+    "name_sr": "Etilen (Eten)",
+    "composition": {
+      "C": 2,
+      "H": 4
+    },
+    "description": "Etilen je najjednostavniji alken sa dvostrukom vezom između dva ugljenik atoma. Najproizvođeniji organski hemijat na svetu. Prirodni biljni hormon koji ubrzava zrenje voća. Osnovna hemijska sirovina za PVC, polietilen i mnoge hemikalije.",
+    "uses": "Sinteza polietilena (PE), PVC, etilen oksida, etanola; zrenje voća, sirovina za petrokemijsku industriju.",
+    "structure_description": "Ravna struktura, sp2 hibridizacija, dvostruka C=C veza, ugao H-C-C ≈ 121.3°",
+    "state_at_stp": "gas",
+    "color": "bezbojna",
+    "melting_point_k": 169.38,
+    "boiling_point_k": 169.42,
+    "molar_mass": 28.054,
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Ethylene",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Ethylene-3D-vdW.png/800px-Ethylene-3D-vdW.png",
+    "tags": [
+      "alken",
+      "polimer",
+      "biljni hormon",
+      "organska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "C2H4O",
+    "name": "Acetaldehyde",
+    "name_sr": "Acetaldehid (Etanal)",
+    "composition": {
+      "C": 2,
+      "H": 4,
+      "O": 1
+    },
+    "description": "Acetaldehid je bezbojni tečni aldehid sa voćnim mirisom. Nastaje oksidacijom etanola u organizmu (toksičan metabolit alkohola, odgovoran za mamurluk). Sirovina za sintezu sirćetne kiseline.",
+    "uses": "Sinteza sirćetne kiseline i parfema, aromatičnih jedinjenja, srebrno ogledalo reakcija, intermedijer.",
+    "structure_description": "Karbonilna C=O veza, CH3-CHO, sp2 C na kraju",
+    "state_at_stp": "liquid",
+    "color": "bezbojna",
+    "melting_point_k": 150.15,
+    "boiling_point_k": 293.45,
+    "molar_mass": 44.053,
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Acetaldehyde",
+    "image_url": null,
+    "tags": [
+      "aldehid",
+      "toksičan",
+      "organska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "C2H4O2",
+    "name": "Acetic Acid",
+    "name_sr": "Sirćetna Kiselina",
+    "composition": {
+      "C": 2,
+      "H": 4,
+      "O": 2
+    },
+    "description": "Sirćetna kiselina je slaba organska kiselina sa karakterističnim mirisom sirćeta. Rastvor od 5-8% se naziva sirće. Aktivna supstanca u fermentaciji etanola. Ka = 1.8×10^-5. Važna hemijska sirovina u petrohemijskoj industriji.",
+    "uses": "Sirće (prehrambena konzervacija), sinteza polietilen tereftalata (PET plastika), anhidrida, acetona, farmaceutici, rastvarač, fotografija.",
+    "structure_description": "CH3-COOH, karboksilna C=O veza, sp2 C, vodonična veza između molekula (dimerizam u pari)",
+    "state_at_stp": "liquid",
+    "color": "bezbojna",
+    "melting_point_k": 289.81,
+    "boiling_point_k": 391.21,
+    "molar_mass": 60.052,
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Acetic_acid",
+    "image_url": null,
+    "tags": [
+      "kiselina",
+      "sirce",
+      "prehrambena",
+      "organska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "C2H5NO",
+    "name": "Acetamide",
+    "name_sr": "Acetamid",
+    "composition": {
+      "C": 2,
+      "H": 5,
+      "N": 1,
+      "O": 1
+    },
+    "description": "Acetamid je najjednostavniji amid sirćetne kiseline, beli kristalni čvrst materijal sa neprijatnim mišjim mirisom. Polaran solvent sa visokom dielektričnom konstantom. Koristi se kao plastifikator i rastvarač za soli.",
+    "uses": "Rastvarač za neorganske soli, plastifikator, sinteza farmaceutika, inhibitor korozije.",
+    "structure_description": "CH3-C(=O)-NH2, amid veza (C-N sa parcijalnim dvojnim karakterom), sp2 C",
+    "state_at_stp": "solid",
+    "color": "bela",
+    "melting_point_k": 354.15,
+    "boiling_point_k": 494.15,
+    "molar_mass": 59.067,
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Acetamide",
+    "image_url": null,
+    "tags": [
+      "amid",
+      "rastvarač",
+      "organska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "C2H6",
+    "name": "Ethane",
+    "name_sr": "Etan",
+    "composition": {
+      "C": 2,
+      "H": 6
+    },
+    "description": "Etan je drugi po vrsti ugljovodonički alkan sa jednositrukom C-C vezom. Nalazi se u prirodnom gasu (oko 6%). Bezbojan gas bez mirisa, zapaljiv. Pirolizom se dobija etilen koji je važna hemijska sirovina.",
+    "uses": "Gorivo, sirovina za etilen (piroliza), rashladni agens u kriogenici, sinteza etanola.",
+    "structure_description": "Staggered konformacija, sp3 hibridizacija, rotirajuća C-C veza",
+    "state_at_stp": "gas",
+    "color": "bezbojna",
+    "melting_point_k": 90.35,
+    "boiling_point_k": 184.55,
+    "molar_mass": 30.069,
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Ethane",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Ethane-3D-balls.png/1200px-Ethane-3D-balls.png",
+    "tags": [
+      "alkan",
+      "gas",
+      "organska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "C2H6O",
+    "name": "Ethanol",
+    "name_sr": "Etanol",
+    "composition": {
+      "C": 2,
+      "H": 6,
+      "O": 1
+    },
+    "description": "Etanol je alkohol koji se nalazi u alkoholnim pićima, nastaje fermentacijom šećera kvascem. Antiseptik, rastvarač, gorivo. Relativno nisko toksičan u malim dozama, ali visoko toksičan u velikim količinama ili kod dugotrajne upotrebe.",
+    "uses": "Alkoholna pića, antiseptik, dezinficijens, gorivo (E85), rastvarač, sinteza etera i estara.",
+    "structure_description": "Sp3 C atomi, O-H veza, CH3-CH2-OH linearni lanac",
+    "state_at_stp": "liquid",
+    "color": "bezbojna",
+    "melting_point_k": 159.06,
+    "boiling_point_k": 351.44,
+    "molar_mass": 46.068,
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Ethanol",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Ethanol-3D-balls.png/1200px-Ethanol-3D-balls.png",
+    "tags": [
+      "alkohol",
+      "pice",
+      "antiseptik",
+      "gorivo",
+      "organska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "C3H6",
+    "name": "Propene",
+    "name_sr": "Propen",
+    "composition": {
+      "C": 3,
+      "H": 6
+    },
+    "description": "Alken sa tri ugljenikova atoma.",
+    "uses": "Sinteza polipropilena.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Propene",
+    "tags": [
+      "alken",
+      "organska",
+      "skola"
+    ],
+    "school": true,
+    "school_level": "Srednji"
+  },
+  {
+    "formula": "C3H6O",
+    "name": "Acetone",
+    "name_sr": "Aceton",
+    "composition": {
+      "C": 3,
+      "H": 6,
+      "O": 1
+    },
+    "description": "Aceton je najjednostavniji keton, bezbojni tečni rastvarač sa voćnim mirisom. Mešljiv sa vodom u svim razmerama. Jedini keton koji nastaje u telu (ketoza). Nisko toksičan rastvarač.",
+    "uses": "Rastvarač (boja, lakovi, smole), uklanjač laka za nokte, sinteza metakrilne kiseline i bisfenol-A (BPA), čišćenje u laboratorijama.",
+    "structure_description": "Planarna karbonilna C=O, sp2 C, ugao C-C-C ≈ 116°",
+    "state_at_stp": "liquid",
+    "color": "bezbojna",
+    "melting_point_k": 178.3,
+    "boiling_point_k": 329.44,
+    "molar_mass": 58.079,
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Acetone",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Acetone-3D-balls.png/1200px-Acetone-3D-balls.png",
+    "tags": [
+      "keton",
+      "rastvarač",
+      "organska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "C3H6O2",
+    "name": "Propionic Acid",
+    "name_sr": "Propionska Kiselina",
+    "composition": {
+      "C": 3,
+      "H": 6,
+      "O": 2
+    },
+    "description": "Karboksilna kiselina sa tri C atoma.",
+    "uses": "Konzervans u hrani, organska sinteza.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Propionic_acid",
+    "tags": [
+      "kiselina",
+      "organska"
+    ],
+    "school": true,
+    "school_level": "Srednji"
+  },
+  {
+    "formula": "C3H8",
+    "name": "Propane",
+    "name_sr": "Propan",
+    "composition": {
+      "C": 3,
+      "H": 8
+    },
+    "description": "Propan je alkan sa tri ugljenik atoma. Čuva se i transportuje kao utečnjeni naftni gas (LPG). Koristi se kao gorivo za kuhanje i grejanje, posebno u ruralnim područjima bez gasnih instalacija.",
+    "uses": "LPG gorivo za kuhanje i grejanje, auto-gas, rashladni agens (R-290), sirovina za propilen.",
+    "structure_description": "Savijeni lanac, sp3 hibridizacija, ugao C-C-C ≈ 112°",
+    "state_at_stp": "gas",
+    "color": "bezbojna",
+    "melting_point_k": 85.52,
+    "boiling_point_k": 231.08,
+    "molar_mass": 44.096,
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Propane",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Propane-3D-vdW.png/800px-Propane-3D-vdW.png",
+    "tags": [
+      "alkan",
+      "LPG",
+      "gorivo",
+      "organska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "C3H8O",
+    "name": "Propanol",
+    "name_sr": "Propanol",
+    "composition": {
+      "C": 3,
+      "H": 8,
+      "O": 1
+    },
+    "description": "Alkohol sa tri ugljenika.",
+    "uses": "Rastvarač, antiseptik.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Propanol",
+    "tags": [
+      "alkohol",
+      "organska",
+      "skola"
+    ],
+    "school": true,
+    "school_level": "Srednji"
+  },
+  {
+    "formula": "C4H10",
+    "name": "Butane",
+    "name_sr": "Butan",
+    "composition": {
+      "C": 4,
+      "H": 10
+    },
+    "description": "Butan je alkan sa četiri ugljenik atoma. Dolazi u dva izomerna oblika: n-butan i izobutan. Koristi se kao gorivo u upaljačima i LPG mesavinama, kao rashladni agens i sirovina za sintezu.",
+    "uses": "Upaljači (LPG), auto-gorivo, sinteza butadiena (guma), polibuten polimer, rashladni agens.",
+    "structure_description": "Linerani lanac (n-butan) ili razgranati (izobutan), sp3 hibridizacija",
+    "state_at_stp": "gas",
+    "color": "bezbojna",
+    "melting_point_k": 134.86,
+    "boiling_point_k": 272.65,
+    "molar_mass": 58.123,
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Butane",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Butane-3D-balls.png/1200px-Butane-3D-balls.png",
+    "tags": [
+      "alkan",
+      "LPG",
+      "gorivo",
+      "organska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "C4H8",
+    "name": "Butene",
+    "name_sr": "Buten",
+    "composition": {
+      "C": 4,
+      "H": 8
+    },
+    "description": "Alken sa četiri ugljenika.",
+    "uses": "Polimerna industrija.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Butene",
+    "tags": [
+      "alken",
+      "organska",
+      "skola"
+    ],
+    "school": true,
+    "school_level": "Srednji"
+  },
+  {
+    "formula": "C4H8O2",
+    "name": "Butyric Acid",
+    "name_sr": "Buterna Kiselina",
+    "composition": {
+      "C": 4,
+      "H": 8,
+      "O": 2
+    },
+    "description": "Karboksilna kiselina karakterističnog mirisa.",
+    "uses": "Organska sinteza, esteri.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Butyric_acid",
+    "tags": [
+      "kiselina",
+      "organska"
+    ],
+    "school": true,
+    "school_level": "Srednji"
+  },
+  {
+    "formula": "C5H12",
+    "name": "Pentane",
+    "name_sr": "Pentan",
+    "composition": {
+      "C": 5,
+      "H": 12
+    },
+    "description": "Alkan sa pet ugljenikovih atoma.",
+    "uses": "Rastvarač, standard u hromatografiji.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Pentane",
+    "tags": [
+      "alkan",
+      "organska",
+      "skola"
+    ],
+    "school": true,
+    "school_level": "Srednji"
+  },
+  {
+    "formula": "C6H12O6",
+    "name": "Glucose",
+    "name_sr": "Glukoza",
+    "composition": {
+      "C": 6,
+      "H": 12,
+      "O": 6
+    },
+    "description": "Glukoza je najvažniji monosaharid, primarni izvor energije za ćelije. Nastaje fotosintezom iz CO2 i H2O. Dextro-glukoza (D-glukoza) je biomedicinsko relevantna forma. Osnova za sintezu celuloze (biljne ćelijske stene) i skroba.",
+    "uses": "Prehrambena industrija, intravenozni rastvor (5% glukoza), biohemija, fermentacija alkohola, sinteza vitamina C.",
+    "structure_description": "Aciklično: aldoheksoza (aldehidna forma); ciklično: piranosni prsten (α i β anomeri)",
+    "state_at_stp": "solid",
+    "color": "bela",
+    "melting_point_k": 426.15,
+    "boiling_point_k": null,
+    "molar_mass": 180.156,
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Glucose",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Alpha-D-glucopyranose.svg/1200px-Alpha-D-glucopyranose.svg.png",
+    "tags": [
+      "šećer",
+      "biohemija",
+      "hrana",
+      "organska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "C6H14",
+    "name": "Hexane",
+    "name_sr": "Heksan",
+    "composition": {
+      "C": 6,
+      "H": 14
+    },
+    "description": "Alkan, često korišćen kao nepolarni rastvarač.",
+    "uses": "Ekstrakcija ulja, organska sinteza.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Hexane",
+    "tags": [
+      "alkan",
+      "organska",
+      "skola"
+    ],
+    "school": true,
+    "school_level": "Srednji"
+  },
+  {
+    "formula": "C6H6",
+    "name": "Benzene",
+    "name_sr": "Benzen",
+    "composition": {
+      "C": 6,
+      "H": 6
+    },
+    "description": "Benzen je aromatični ugljovodonik sa prstenastom strukturom i delokalizovanim π elektronima. Kancerorogen — izloženost se mora minimizirati. Osnova petrokemijske industrije i polazna sirovina za sintezu hiljada organskih jedinjenja.",
+    "uses": "Sinteza plastike (polistiren, nylon, poluretan), sintetski kaučuk, pesticidi, boje, farmaceutici.",
+    "structure_description": "Ravni šestougaoni prsten, sp2 hibridizacija, potpuno delokalizovani π sistem (aromatičnost)",
+    "state_at_stp": "liquid",
+    "color": "bezbojna",
+    "melting_point_k": 278.68,
+    "boiling_point_k": 353.22,
+    "molar_mass": 78.112,
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Benzene",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Benzene-3D-vdW.png/800px-Benzene-3D-vdW.png",
+    "tags": [
+      "aromatičan",
+      "kancerorogen",
+      "organska",
+      "industrijska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "C7H16",
+    "name": "Heptane",
+    "name_sr": "Heptan",
+    "composition": {
+      "C": 7,
+      "H": 16
+    },
+    "description": "Referentno gorivo za oktanski broj 0.",
+    "uses": "Petrohemija, laboratorije.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Heptane",
+    "tags": [
+      "alkan",
+      "organska"
+    ],
+    "school": true,
+    "school_level": "Srednji"
+  },
+  {
+    "formula": "C8H18",
+    "name": "Octane",
+    "name_sr": "Oktan",
+    "composition": {
+      "C": 8,
+      "H": 18
+    },
+    "description": "Komponenta benzina, važan za oktanski broj.",
+    "uses": "Goriva, petrohemija.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Octane",
+    "tags": [
+      "alkan",
+      "organska",
+      "skola"
+    ],
+    "school": true,
+    "school_level": "Srednji"
+  },
+  {
+    "formula": "CCl4",
+    "name": "Carbon Tetrachloride",
+    "name_sr": "Ugljen Tetrahlorid",
+    "composition": {
+      "C": 1,
+      "Cl": 4
+    },
+    "description": "Ugljen tetrahlorid je bezbojni, nezapaljivi tečni rastvarač sa slatkastim mirisom. Nekada korišćen kao aparati za gašenje požara i čišćenje suvih tkanina, ali je sada zabranjem zbog visoike toksičnosti i uticaja na ozonski omotač.",
+    "uses": "Nekada: gašenje požara, suvo čišćenje, rastvarač. Danas: sinteza freona, istraživački NMR rastvarač.",
+    "structure_description": "Tetrahedarska geometrija, sp3 C, 4 C-Cl veze, ugao Cl-C-Cl ≈ 109.5°",
+    "state_at_stp": "liquid",
+    "color": "bezbojna",
+    "melting_point_k": 250.15,
+    "boiling_point_k": 349.85,
+    "molar_mass": 153.823,
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Carbon_tetrachloride",
+    "image_url": null,
+    "tags": [
+      "rastvarač",
+      "toksičan",
+      "ozonski sloj",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "CH2O",
+    "name": "Formaldehyde",
+    "name_sr": "Formaldehid",
+    "composition": {
+      "C": 1,
+      "H": 2,
+      "O": 1
+    },
+    "description": "Formaldehid je najjednostavniji aldehid, bezbojni gas sa oštrim neprijatnim mirisom. Kancerorogen. Konzervans bioloških uzoraka (formalin = 37% vodeni rastvor). Industrijska sirovina za smole i plastiku.",
+    "uses": "Konzerviranje bioloških uzoraka (formalin), sinteza fenol-formaldehidnih smola (bakelit, urea-formaldehid), dezinficijens.",
+    "structure_description": "Ravna molekula, sp2 C, karbonilna C=O veza, H-C-H ugao ≈ 116°",
+    "state_at_stp": "gas",
+    "color": "bezbojna",
+    "melting_point_k": 181.15,
+    "boiling_point_k": 254.05,
+    "molar_mass": 30.026,
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Formaldehyde",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Formaldehyde-3D-vdW.png/800px-Formaldehyde-3D-vdW.png",
+    "tags": [
+      "aldehid",
+      "kancerorogen",
+      "konzervans",
+      "organska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "CH4",
+    "name": "Methane",
+    "name_sr": "Metan",
+    "composition": {
+      "C": 1,
+      "H": 4
+    },
+    "description": "Metan je najjednostavniji ugljovodonik i glavni sastojak prirodnog gasa. Bezbojan, bez mirisa, visoko zapaljiv. Snažan gasovi staklene bašte — 25 puta jači od CO2 u 100-godišnjem periodu. Nastaje raspadanjem organskih materija (stajnjak, moevare, ruminanti).",
+    "uses": "Gorivo za grejanje i kuvanje, električna energija, hemijska sirvina za sintezu metanola i acetilena, vodonika, amonijaka.",
+    "structure_description": "Tetrahedarska geometrija, ugao H-C-H ≈ 109.5°, sp3 hibridizacija",
+    "state_at_stp": "gas",
+    "color": "bezbojna",
+    "melting_point_k": 90.68,
+    "boiling_point_k": 111.65,
+    "molar_mass": 16.043,
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Methane",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Methane-3D-balls.png/1200px-Methane-3D-balls.png",
+    "tags": [
+      "ugljovodonik",
+      "gorivo",
+      "gas",
+      "organska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "CH4N2O",
+    "name": "Urea",
+    "name_sr": "Urea",
+    "composition": {
+      "C": 1,
+      "H": 4,
+      "N": 2,
+      "O": 1
+    },
+    "description": "Urea je organski spoj koji je Wöhler sintetisao 1828. — prvi put da je organski spoj sintetizovan od neorganskih materijala. Glavni krajnji produkt metabolizma proteina kod sisara. Najvažnije azotno đubrivo.",
+    "uses": "Đubrivo (oko 90% upotrebe), sinteza urea-formaldehidnih smola, farmaceutici, kozmetika, prehrambeni aditiv.",
+    "structure_description": "Planarna molekula, dve NH2 grupe vezane za karbonilni C=O",
+    "state_at_stp": "solid",
+    "color": "bela",
+    "melting_point_k": 405.65,
+    "boiling_point_k": null,
+    "molar_mass": 60.055,
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Urea",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Urea-3D-balls.png/1200px-Urea-3D-balls.png",
+    "tags": [
+      "fertilizer",
+      "metabolizam",
+      "organska",
+      "industrijska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "CH4O",
+    "name": "Methanol",
+    "name_sr": "Metanol",
+    "composition": {
+      "C": 1,
+      "H": 4,
+      "O": 1
+    },
+    "description": "Metanol je najjednostavniji alkohol, bezbojni toksični gas (otrovan pić — uzrokuje slepilo i smrt). Gorivi tečni ugljovodonik. Koristi se kao gorivo, rastvarač i hemijska sirovina. Može nastati metabolizmom aspartama u telu.",
+    "uses": "Gorivo za trke automobila, sinteza formaldehida i sirćetne kiseline, biodizela, rastvarač, antifriza.",
+    "structure_description": "Sp3 hibridizacija na C, tetrahedarski C, savijeni O-H ugao",
+    "state_at_stp": "liquid",
+    "color": "bezbojna",
+    "melting_point_k": 175.47,
+    "boiling_point_k": 337.85,
+    "molar_mass": 32.042,
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Methanol",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Methanol-3D-balls.png/1200px-Methanol-3D-balls.png",
+    "tags": [
+      "alkohol",
+      "toksičan",
+      "gorivo",
+      "organska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "CHNO",
+    "name": "Isocyanic Acid",
+    "name_sr": "Izocijanatna Kiselina",
+    "composition": {
+      "C": 1,
+      "H": 1,
+      "N": 1,
+      "O": 1
+    },
+    "description": "Izocijanatna kiselina je nestabilna organska kiselina u ravnoteži sa cijanatnom kiselinom (HOCN). Prekursor izocijanata koji se koriste u sintezi poliuretana. Nastaje u reakcijama karbamata i uree.",
+    "uses": "Intermedijer u sintezi poliuretana, izocijanati (MDI, TDI) za penasti polimer, agrohemija.",
+    "structure_description": "H-N=C=O, linearni N=C=O sa H vezan za N; ravnotežno isomerna sa cijanatnom kiselinom (HOCN)",
+    "state_at_stp": "liquid",
+    "color": "bezbojna",
+    "melting_point_k": 286.65,
+    "boiling_point_k": 325.15,
+    "molar_mass": 43.024,
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Isocyanic_acid",
+    "image_url": null,
+    "tags": [
+      "kiselina",
+      "polimer sinteza",
+      "organska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "CO",
+    "name": "Carbon Monoxide",
+    "name_sr": "Ugljen Monoksid",
+    "composition": {
+      "C": 1,
+      "O": 1
+    },
+    "description": "Ugljen monoksid je bezbojni, bez mirisa, visoko toksični gas koji nastaje nepotpunim sagorevanjem ugljenika. Veže se 250 puta jače za hemoglobin nego kiseonik — uzrokuje trovanje ugljenokisidom koje može biti fatalno. Stabilan i inertni spoj sa trostrukom C≡O vezom.",
+    "uses": "Sinteza gasa (water gas shift), metalurgija (redukcija oksida metala), sinteza metanola i fosgena, gorivo (CO u sirovom gasu).",
+    "structure_description": "Linearni molekul, trostruka C≡O veza (izomorfna sa N2), rezonantne strukture",
+    "state_at_stp": "gas",
+    "color": "bezbojna",
+    "melting_point_k": 68.13,
+    "boiling_point_k": 81.6,
+    "molar_mass": 28.01,
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Carbon_monoxide",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Carbon_monoxide_3D_vdW.png/800px-Carbon_monoxide_3D_vdW.png",
+    "tags": [
+      "toksičan",
+      "gas",
+      "neorganska",
+      "sagorevanje"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "CO2",
+    "name": "Carbon Dioxide",
+    "name_sr": "Ugljen Dioksid",
+    "composition": {
+      "C": 1,
+      "O": 2
+    },
+    "description": "Ugljen dioksid je bezbojan gas koji nastaje sagorevanjem ugljenikovih jedinjenja i disanjem. Ključni gasovi staklene bašte. Biljke ga apsorbuju u fotosintezi. CO2 u vodi daje ugljenu kiselinu (H2CO3). Suvi led je čvrsti CO2.",
+    "uses": "Gasovito piće (gazirana voda, sokovi, pivo), gasovi za zašittu (CO2 aparati), suvi led, ubrzivač rasta biljaka u staklenicima, hladnjaci superkritični.",
+    "structure_description": "Linearni molekul O=C=O, sp hibridizacija, dve dvostruke C=O veze",
+    "state_at_stp": "gas",
+    "color": "bezbojna",
+    "melting_point_k": 216.55,
+    "boiling_point_k": 194.65,
+    "molar_mass": 44.009,
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Carbon_dioxide",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Carbon-dioxide-3D-balls.png/1200px-Carbon-dioxide-3D-balls.png",
+    "tags": [
+      "gas_staklene_baste",
+      "fotosinteza",
+      "gas",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "CS2",
+    "name": "Carbon Disulfide",
+    "name_sr": "Ugljen Disulfid",
+    "composition": {
+      "C": 1,
+      "S": 2
+    },
+    "description": "Ugljen disulfid je bezbojni, zapaljivi tečni rastvarač sa neprijatnim mirisom. Visoko toksičan, neurotoksin. Koristi se kao rastvarač za masti, gume, voskove i kao sirovina za viskoznu svilu i celofan.",
+    "uses": "Sinteza viskoza (veštačka svila), celofana, ugljiktetrahlorda i karbonatnih insekticida, rastvarač.",
+    "structure_description": "Linearni S=C=S, analogni CO2, dve dvostruke C=S veze",
+    "state_at_stp": "liquid",
+    "color": "bezbojna",
+    "melting_point_k": 161.15,
+    "boiling_point_k": 319.37,
+    "molar_mass": 76.139,
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Carbon_disulfide",
+    "image_url": null,
+    "tags": [
+      "rastvarač",
+      "toksičan",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "Ca(HCO3)2",
+    "name": "Calcium Bicarbonate",
+    "name_sr": "Kalcijum Hidrogenkarbonat",
+    "composition": {
+      "Ca": 1,
+      "H": 2,
+      "C": 2,
+      "O": 6
+    },
+    "description": "So prisutna u tvrdoj vodi (uglavnom u rastvoru).",
+    "uses": "Hemija vode, geologija.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Calcium_bicarbonate",
+    "tags": [
+      "so",
+      "voda",
+      "neorganska"
+    ],
+    "school": true,
+    "school_level": "Srednji"
+  },
+  {
+    "formula": "Ca(OH)2",
+    "name": "Calcium Hydroxide",
+    "name_sr": "Kalcijum Hidroksid",
+    "composition": {
+      "Ca": 1,
+      "O": 2,
+      "H": 2
+    },
+    "description": "Gašeni kreč, često jedinjenje u školskim eksperimentima.",
+    "uses": "Građevina, neutralizacija kiselina, prečišćavanje vode.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Calcium_hydroxide",
+    "tags": [
+      "baza",
+      "neorganska",
+      "skola"
+    ],
+    "school": true,
+    "school_level": "Srednji"
+  },
+  {
+    "formula": "Ca3(PO4)2",
+    "name": "Calcium Phosphate",
+    "name_sr": "Kalcijum Fosfat",
+    "composition": {
+      "Ca": 3,
+      "P": 2,
+      "O": 8
+    },
+    "description": "Važan biomineral kostiju i zuba.",
+    "uses": "Đubriva, biomedicina.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Tricalcium_phosphate",
+    "tags": [
+      "so",
+      "biomineral",
+      "neorganska"
+    ],
+    "school": true,
+    "school_level": "Srednji"
+  },
+  {
+    "formula": "CaC2",
+    "name": "Calcium Carbide",
+    "name_sr": "Kalcijum Karbid",
+    "composition": {
+      "Ca": 1,
+      "C": 2
+    },
+    "description": "Važan industrijski karbid.",
+    "uses": "Proizvodnja acetilena.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Calcium_carbide",
+    "tags": [
+      "karbid",
+      "neorganska",
+      "skola"
+    ],
+    "school": true,
+    "school_level": "Srednji"
+  },
+  {
+    "formula": "CaCO3",
+    "name": "Calcium Carbonate",
+    "name_sr": "Kalcijum Karbonat",
+    "composition": {
+      "Ca": 1,
+      "C": 1,
+      "O": 3
+    },
+    "description": "Kalcijum karbonat je rasprostranjeni mineral — krečnjak, mramor i kreč su isti hemijski spoj u različitim formama. Školjke i kosti sadrže CaCO3. Kalcinacijom se dobija CaO (kreč). Jedna od najvećih mineralnih rezervi na Zemlji.",
+    "uses": "Građevinski materijal, kalcijum suplement u hrani, antacid (tableta za kiseli stomak), papirna industrija, pigment (TiO2 + CaCO3).",
+    "structure_description": "Jonska rešetka, Ca2+ i CO3^2- joni, romboedralna (kalcit) ili ortorombska (aragonit) forma",
+    "state_at_stp": "solid",
+    "color": "bela",
+    "melting_point_k": 1612,
+    "boiling_point_k": null,
+    "molar_mass": 100.086,
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Calcium_carbonate",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Calcite_R040070.jpg/1200px-Calcite_R040070.jpg",
+    "tags": [
+      "mineral",
+      "karbonat",
+      "jonska",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "CaCl2",
+    "name": "Calcium Chloride",
+    "name_sr": "Kalcijum Hlorid",
+    "composition": {
+      "Ca": 1,
+      "Cl": 2
+    },
+    "description": "Higroskopna so kalcijuma.",
+    "uses": "Sušenje gasova, odleđivanje puteva.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Calcium_chloride",
+    "tags": [
+      "so",
+      "neorganska"
+    ],
+    "school": true,
+    "school_level": "Srednji"
+  },
+  {
+    "formula": "CaO",
+    "name": "Calcium Oxide",
+    "name_sr": "Kalcijum Oksid (Kreč)",
+    "composition": {
+      "Ca": 1,
+      "O": 1
+    },
+    "description": "Kalcijum oksid (živi kreč) dobija se kalcinacijom krečnjaka (CaCO3) iznad 825°C. Bijela, prahasta čvrsta baza koja burno reaguje sa vodom (hidracija — ugašeni kreč Ca(OH)2). Visoka tačka topljenja (2613°C). Jedan od najvažnijih industrijskih materijala.",
+    "uses": "Građevinarstvo (mort, beton), čelik industrija (odsumporavanje), ekološka zaštita (desulfurizacija dimnih gasova), prečišćavanje vode.",
+    "structure_description": "NaCl-tip jonske rešetke, Ca2+ i O2- joni",
+    "state_at_stp": "solid",
+    "color": "bela",
+    "melting_point_k": 2886,
+    "boiling_point_k": 3120,
+    "molar_mass": 56.077,
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Calcium_oxide",
+    "image_url": null,
+    "tags": [
+      "kreč",
+      "oksid",
+      "bazni oksid",
+      "industrijska",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "CaSO4",
+    "name": "Calcium Sulfate",
+    "name_sr": "Kalcijum Sulfat (Gips)",
+    "composition": {
+      "Ca": 1,
+      "S": 1,
+      "O": 4
+    },
+    "description": "Mineral gips, važan građevinski materijal.",
+    "uses": "Građevina, medicinski kalupi.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Calcium_sulfate",
+    "tags": [
+      "so",
+      "mineral",
+      "neorganska"
+    ],
+    "school": true,
+    "school_level": "Srednji"
+  },
+  {
+    "formula": "CdO",
+    "name": "Cadmium Oxide",
+    "name_sr": "Kadmijum Oksid",
+    "composition": {
+      "Cd": 1,
+      "O": 1
+    },
+    "description": "Osnovni oksid kadmijuma.",
+    "uses": "Pigmenti, baterije.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Cadmium_oxide",
+    "tags": [
+      "oksid",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "CeO2",
+    "name": "Cerium(IV) Oxide",
+    "name_sr": "Cerijum(IV) Oksid",
+    "composition": {
+      "Ce": 1,
+      "O": 2
+    },
+    "description": "Važan oksid cerijuma.",
+    "uses": "Katalizatori, poliranje stakla.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Cerium(IV)_oxide",
+    "tags": [
+      "oksid",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "ClF3",
+    "name": "Chlorine Trifluoride",
+    "name_sr": "Hlor Trifluorid",
+    "composition": {
+      "Cl": 1,
+      "F": 3
+    },
+    "description": "Hlor trifluorid je bezbojni, jaki oksidans i fluorinirajući agens toliko reaktivan da pali pesak, azbest i vlažne materijale spontano. Jedan od najreaktivnijih hemikalija poznatih. Korišćen historijki u nuklearnoj industriji za volatile UF6.",
+    "uses": "Sintezu UF6 (nuklearno gorivo), čišćenje poluprovodničkih komora (CVD industrijsa), hemijska istraživanja.",
+    "structure_description": "Ugaona oblika-T geometrija, sp3d Cl, dva aksijalna F i jedan ekvatorijalni F, 2 para slobodnih elektrona",
+    "state_at_stp": "gas",
+    "color": "bezbojna",
+    "melting_point_k": 197.15,
+    "boiling_point_k": 284.87,
+    "molar_mass": 92.448,
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Chlorine_trifluoride",
+    "image_url": null,
+    "tags": [
+      "jaki oksidans",
+      "opasan",
+      "nuklearna",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "Co(OH)2",
+    "name": "Cobalt(II) Hydroxide",
+    "name_sr": "Kobalt(II) Hidroksid",
+    "composition": {
+      "Co": 1,
+      "O": 2,
+      "H": 2
+    },
+    "description": "Hidroksid kobalta.",
+    "uses": "Elektrode i kataliza.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Cobalt(II)_hydroxide",
+    "tags": [
+      "baza",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "Co2O3",
+    "name": "Cobalt(III) Oxide",
+    "name_sr": "Kobalt(III) Oksid",
+    "composition": {
+      "Co": 2,
+      "O": 3
+    },
+    "description": "Viši oksid kobalta.",
+    "uses": "Katalizatori.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Cobalt(III)_oxide",
+    "tags": [
+      "oksid",
+      "neorganska"
+    ],
+    "school": true,
+    "school_level": "Srednji"
+  },
+  {
+    "formula": "CoCl2",
+    "name": "Cobalt(II) Chloride",
+    "name_sr": "Kobalt(II) Hlorid",
+    "composition": {
+      "Co": 1,
+      "Cl": 2
+    },
+    "description": "Hlorid kobalta.",
+    "uses": "Indikatori vlage.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Cobalt(II)_chloride",
+    "tags": [
+      "so",
+      "neorganska"
+    ],
+    "school": true,
+    "school_level": "Srednji"
+  },
+  {
+    "formula": "CoO",
+    "name": "Cobalt(II) Oxide",
+    "name_sr": "Kobalt(II) Oksid",
+    "composition": {
+      "Co": 1,
+      "O": 1
+    },
+    "description": "Osnovni oksid kobalta.",
+    "uses": "Keramički pigmenti.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Cobalt(II)_oxide",
+    "tags": [
+      "oksid",
+      "neorganska"
+    ],
+    "school": true,
+    "school_level": "Srednji"
+  },
+  {
+    "formula": "CoSO4",
+    "name": "Cobalt(II) Sulfate",
+    "name_sr": "Kobalt(II) Sulfat",
+    "composition": {
+      "Co": 1,
+      "S": 1,
+      "O": 4
+    },
+    "description": "Sulfat kobalta.",
+    "uses": "Galvanizacija.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Cobalt(II)_sulfate",
+    "tags": [
+      "so",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "Cr(OH)3",
+    "name": "Chromium(III) Hydroxide",
+    "name_sr": "Hrom(III) Hidroksid",
+    "composition": {
+      "Cr": 1,
+      "O": 3,
+      "H": 3
+    },
+    "description": "Amfoterni hidroksid hroma.",
+    "uses": "Analitička hemija.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Chromium(III)_hydroxide",
+    "tags": [
+      "amfoteran",
+      "neorganska"
+    ],
+    "school": true,
+    "school_level": "Srednji"
+  },
+  {
+    "formula": "Cr2O3",
+    "name": "Chromium(III) Oxide",
+    "name_sr": "Hrom(III) Oksid",
+    "composition": {
+      "Cr": 2,
+      "O": 3
+    },
+    "description": "Zeleni oksid hroma.",
+    "uses": "Pigmenti.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Chromium(III)_oxide",
+    "tags": [
+      "oksid",
+      "neorganska"
+    ],
+    "school": true,
+    "school_level": "Srednji"
+  },
+  {
+    "formula": "CrCl3",
+    "name": "Chromium(III) Chloride",
+    "name_sr": "Hrom(III) Hlorid",
+    "composition": {
+      "Cr": 1,
+      "Cl": 3
+    },
+    "description": "Hlorid hroma (+3).",
+    "uses": "Hemijska sinteza.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Chromium(III)_chloride",
+    "tags": [
+      "so",
+      "neorganska"
+    ],
+    "school": true,
+    "school_level": "Srednji"
+  },
+  {
+    "formula": "CrO3",
+    "name": "Chromium(VI) Oxide",
+    "name_sr": "Hrom(VI) Oksid",
+    "composition": {
+      "Cr": 1,
+      "O": 3
+    },
+    "description": "Kiseli oksid hroma (+6).",
+    "uses": "Oksidans u laboratoriji.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Chromium_trioxide",
+    "tags": [
+      "oksid",
+      "oksidans",
+      "neorganska"
+    ],
+    "school": true,
+    "school_level": "Srednji"
+  },
+  {
+    "formula": "Cs2CO3",
+    "name": "Cesium Carbonate",
+    "name_sr": "Cezijum Karbonat",
+    "composition": {
+      "Cs": 2,
+      "C": 1,
+      "O": 3
+    },
+    "description": "Karbonat cezijuma.",
+    "uses": "Organska sinteza i kataliza.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Cesium_carbonate",
+    "tags": [
+      "so",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "Cs2SO4",
+    "name": "Cesium Sulfate",
+    "name_sr": "Cezijum Sulfat",
+    "composition": {
+      "Cs": 2,
+      "S": 1,
+      "O": 4
+    },
+    "description": "Sulfat cezijuma.",
+    "uses": "Specijalna merenja gustine rastvora.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Caesium_sulfate",
+    "tags": [
+      "so",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "CsCl",
+    "name": "Cesium Chloride",
+    "name_sr": "Cezijum Hlorid",
+    "composition": {
+      "Cs": 1,
+      "Cl": 1
+    },
+    "description": "Stabilna so cezijuma.",
+    "uses": "Laboratorijska hemija.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Cesium_chloride",
+    "tags": [
+      "so",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "CsNO3",
+    "name": "Cesium Nitrate",
+    "name_sr": "Cezijum Nitrat",
+    "composition": {
+      "Cs": 1,
+      "N": 1,
+      "O": 3
+    },
+    "description": "Nitrat cezijuma.",
+    "uses": "Pirotehnika, laboratorije.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Caesium_nitrate",
+    "tags": [
+      "so",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "CsOH",
+    "name": "Cesium Hydroxide",
+    "name_sr": "Cezijum Hidroksid",
+    "composition": {
+      "Cs": 1,
+      "O": 1,
+      "H": 1
+    },
+    "description": "Jaka baza cezijuma.",
+    "uses": "Specijalna hemijska sinteza.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Caesium_hydroxide",
+    "tags": [
+      "baza",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "Cu(OH)2",
+    "name": "Copper(II) Hydroxide",
+    "name_sr": "Bakar(II) Hidroksid",
+    "composition": {
+      "Cu": 1,
+      "O": 2,
+      "H": 2
+    },
+    "description": "Plavi talog karakterističan za Cu2+ jone.",
+    "uses": "Kvalitativna analiza, fungicidi.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Copper(II)_hydroxide",
+    "tags": [
+      "baza",
+      "neorganska",
+      "skola"
+    ],
+    "school": true,
+    "school_level": "Srednji"
+  },
+  {
+    "formula": "Cu2O",
+    "name": "Copper(I) Oxide",
+    "name_sr": "Bakar(I) Oksid",
+    "composition": {
+      "Cu": 2,
+      "O": 1
+    },
+    "description": "Crveni oksid bakra.",
+    "uses": "Pigmenti, antivegetativni premazi.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Copper(I)_oxide",
+    "tags": [
+      "oksid",
+      "neorganska"
+    ],
+    "school": true,
+    "school_level": "Srednji"
+  },
+  {
+    "formula": "CuCl",
+    "name": "Copper(I) Chloride",
+    "name_sr": "Bakar(I) Hlorid",
+    "composition": {
+      "Cu": 1,
+      "Cl": 1
+    },
+    "description": "Hlorid bakra u oks. stanju +1.",
+    "uses": "Organska sinteza, kataliza.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Copper(I)_chloride",
+    "tags": [
+      "so",
+      "neorganska"
+    ],
+    "school": true,
+    "school_level": "Srednji"
+  },
+  {
+    "formula": "CuCl2",
+    "name": "Copper(II) Chloride",
+    "name_sr": "Bakar(II) Hlorid",
+    "composition": {
+      "Cu": 1,
+      "Cl": 2
+    },
+    "description": "Plavo-zeleno jedinjenje bakra.",
+    "uses": "Kataliza, pigmenti, laboratorije.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Copper(II)_chloride",
+    "tags": [
+      "so",
+      "neorganska"
+    ],
+    "school": true,
+    "school_level": "Srednji"
+  },
+  {
+    "formula": "CuO",
+    "name": "Copper(II) Oxide",
+    "name_sr": "Bakar(II) Oksid",
+    "composition": {
+      "Cu": 1,
+      "O": 1
+    },
+    "description": "Crni oksid bakra.",
+    "uses": "Pigmenti, keramika, školski eksperimenti.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Copper(II)_oxide",
+    "tags": [
+      "oksid",
+      "neorganska",
+      "skola"
+    ],
+    "school": true,
+    "school_level": "Srednji"
+  },
+  {
+    "formula": "CuSO4",
+    "name": "Copper(II) Sulfate",
+    "name_sr": "Bakar(II) Sulfat (Plavi Kamen)",
+    "composition": {
+      "Cu": 1,
+      "S": 1,
+      "O": 4
+    },
+    "description": "Bakar sulfat (plavi kamen) je tamno-plavi kristalni čvrst mineral sa 5 mol vode kristalizacije (pentahidrat). Anti-fungalni i anti-algalni agens koji se koristi u poljoprivredi. Lekar Bordo mešavina (BaSO4 + kreč) za zaštitu vinograda.",
+    "uses": "Fungicid (Bordo mešavina), algicid u bazenima i jezerima, Fling elektrolitički pečat bakra, u laboratorijama, bojadisanje.",
+    "structure_description": "CuSO4·5H2O — bakar(II) jon koordinisan sa 4 H2O i 1 SO4^2-, oktaedarska geometrija",
+    "state_at_stp": "solid",
+    "color": "plava",
+    "melting_point_k": 383.15,
+    "boiling_point_k": 923,
+    "molar_mass": 159.606,
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Copper(II)_sulfate",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Copper%28II%29-sulfate-sample.jpg/1200px-Copper%28II%29-sulfate-sample.jpg",
+    "tags": [
+      "so",
+      "fungicid",
+      "plavi",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "Dy2O3",
+    "name": "Dysprosium Oxide",
+    "name_sr": "Disprozijum Oksid",
+    "composition": {
+      "Dy": 2,
+      "O": 3
+    },
+    "description": "Tipičan oksid disprozijuma.",
+    "uses": "Keramika, magnetni materijali.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Dysprosium(III)_oxide",
+    "tags": [
+      "oksid",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "Er2O3",
+    "name": "Erbium Oxide",
+    "name_sr": "Erbijum Oksid",
+    "composition": {
+      "Er": 2,
+      "O": 3
+    },
+    "description": "Tipičan oksid erbijuma.",
+    "uses": "Optika, keramika.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Erbium(III)_oxide",
+    "tags": [
+      "oksid",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "Eu2O3",
+    "name": "Europium Oxide",
+    "name_sr": "Europijum Oksid",
+    "composition": {
+      "Eu": 2,
+      "O": 3
+    },
+    "description": "Tipičan oksid europijuma.",
+    "uses": "Fosfori za ekrane.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Europium(III)_oxide",
+    "tags": [
+      "oksid",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "Fe(OH)2",
+    "name": "Iron(II) Hydroxide",
+    "name_sr": "Gvožđe(II) Hidroksid",
+    "composition": {
+      "Fe": 1,
+      "O": 2,
+      "H": 2
+    },
+    "description": "Slabo rastvorno bazno jedinjenje gvožđa.",
+    "uses": "Školski eksperimenti taloženja.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Iron(II)_hydroxide",
+    "tags": [
+      "baza",
+      "neorganska",
+      "skola"
+    ],
+    "school": true,
+    "school_level": "Srednji"
+  },
+  {
+    "formula": "Fe(OH)3",
+    "name": "Iron(III) Hydroxide",
+    "name_sr": "Gvožđe(III) Hidroksid",
+    "composition": {
+      "Fe": 1,
+      "O": 3,
+      "H": 3
+    },
+    "description": "Braon talog u reakcijama Fe3+ jona sa bazama.",
+    "uses": "Školske reakcije, taloženje.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Iron(III)_hydroxide",
+    "tags": [
+      "baza",
+      "neorganska",
+      "skola"
+    ],
+    "school": true,
+    "school_level": "Srednji"
+  },
+  {
+    "formula": "Fe2(SO4)3",
+    "name": "Iron(III) Sulfate",
+    "name_sr": "Gvožđe(III) Sulfat",
+    "composition": {
+      "Fe": 2,
+      "S": 3,
+      "O": 12
+    },
+    "description": "Sulfat gvožđa u oks. stanju +3.",
+    "uses": "Koagulant u tretmanu vode.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Iron(III)_sulfate",
+    "tags": [
+      "so",
+      "neorganska"
+    ],
+    "school": true,
+    "school_level": "Srednji"
+  },
+  {
+    "formula": "Fe2O3",
+    "name": "Iron(III) Oxide",
+    "name_sr": "Gvožđe(III) Oksid (Rđa)",
+    "composition": {
+      "Fe": 2,
+      "O": 3
+    },
+    "description": "Gvožđe(III) oksid je crveno-smeđi prah koji je najčešći oksid gvožđa. Prirodno prisutan kao mineral hematit. Rđa je hidratisana verzija Fe2O3. Pigment (Crvenica) i sirovina za čelik.",
+    "uses": "Pigment (crvena boja), magnetni mediji za snimanje, abrazivi (Venice rouge), sinteza čelika (redukcija), katalizatori.",
+    "structure_description": "Korundna struktura (alfa-Fe2O3), svaki Fe3+ okružen sa 6 O2- i obratno",
+    "state_at_stp": "solid",
+    "color": "crveno-smeđa",
+    "melting_point_k": 1838,
+    "boiling_point_k": null,
+    "molar_mass": 159.687,
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Iron(III)_oxide",
+    "image_url": null,
+    "tags": [
+      "oksid",
+      "mineral",
+      "pigment",
+      "rđa",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "Fe3O4",
+    "name": "Iron(II,III) Oxide",
+    "name_sr": "Gvožđe(II,III) Oksid (Magnetit)",
+    "composition": {
+      "Fe": 3,
+      "O": 4
+    },
+    "description": "Magnetit je najjači prirodni magnet i najstariji magnet poznat čoveku. Sadrži i Fe2+ i Fe3+ jone (mešoviti oksid). Crno-smeđi mineral koji se prirodno javlja i koristi od davnina kao magnetna igla kompasa.",
+    "uses": "Prirodni magneti, katalizator u Haber-Bosh procesu za sintezu NH3, MRI kontrastno sredstvo (nanopartikule), boje, magnetni zapisi.",
+    "structure_description": "Spinel inverzna struktura, Fe3+ u tetraedarskim i oktaedarskim pozicijama, Fe2+ u oktaedarskim",
+    "state_at_stp": "solid",
+    "color": "crna",
+    "melting_point_k": 1870,
+    "boiling_point_k": null,
+    "molar_mass": 231.53,
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Iron(II,III)_oxide",
+    "image_url": null,
+    "tags": [
+      "magnet",
+      "mineral",
+      "oksid",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "FeCl2",
+    "name": "Iron(II) Chloride",
+    "name_sr": "Gvožđe(II) Hlorid",
+    "composition": {
+      "Fe": 1,
+      "Cl": 2
+    },
+    "description": "Hlorid gvožđa u oksidacionom stanju +2.",
+    "uses": "Laboratorijska hemija, redukcioni procesi.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Iron(II)_chloride",
+    "tags": [
+      "so",
+      "neorganska"
+    ],
+    "school": true,
+    "school_level": "Srednji"
+  },
+  {
+    "formula": "FeCl3",
+    "name": "Iron(III) Chloride",
+    "name_sr": "Gvožđe(III) Hlorid",
+    "composition": {
+      "Fe": 1,
+      "Cl": 3
+    },
+    "description": "Gvožđe(III) hlorid je tamno-smeđi do crni kristalni čvrst materijal koji lako hidrolizuje u vodi dajući žuto-smeđu tečnost. Lewis kiselina. Koristi se za bakrovane ploče u elektronici (PCB jetkanje) i u procesu lečenja vode.",
+    "uses": "Jetkanje PCB ploča (elektronika), koagulant u obradi vode, Lewis kiselina katalizator, pimenata boja, foto elektrohemija.",
+    "structure_description": "U čvrstom: slojevita rešetka, Fe3+ u oktaedarskim mestima; u rastvorima: oktaedarski [FeCl4]- kompleks",
+    "state_at_stp": "solid",
+    "color": "tamno-smeđa",
+    "melting_point_k": 581.15,
+    "boiling_point_k": 588.15,
+    "molar_mass": 162.204,
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Iron(III)_chloride",
+    "image_url": null,
+    "tags": [
+      "Lewis kiselina",
+      "PCB",
+      "koagulant",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "FeO",
+    "name": "Iron(II) Oxide",
+    "name_sr": "Gvožđe(II) Oksid",
+    "composition": {
+      "Fe": 1,
+      "O": 1
+    },
+    "description": "Osnovni oksid gvožđa (+2).",
+    "uses": "Metalurgija, keramika.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Iron(II)_oxide",
+    "tags": [
+      "oksid",
+      "neorganska"
+    ],
+    "school": true,
+    "school_level": "Srednji"
+  },
+  {
+    "formula": "FeSO4",
+    "name": "Iron(II) Sulfate",
+    "name_sr": "Gvožđe(II) Sulfat",
+    "composition": {
+      "Fe": 1,
+      "S": 1,
+      "O": 4
+    },
+    "description": "Zelenkasta so gvožđa.",
+    "uses": "Suplementi gvožđa, hemijska industrija.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Iron(II)_sulfate",
+    "tags": [
+      "so",
+      "neorganska"
+    ],
+    "school": true,
+    "school_level": "Srednji"
+  },
+  {
+    "formula": "Ga2O3",
+    "name": "Gallium Oxide",
+    "name_sr": "Galijum Oksid",
+    "composition": {
+      "Ga": 2,
+      "O": 3
+    },
+    "description": "Oksid galijuma.",
+    "uses": "Elektronika, optika.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Gallium(III)_oxide",
+    "tags": [
+      "oksid",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "Gd2O3",
+    "name": "Gadolinium Oxide",
+    "name_sr": "Gadolinijum Oksid",
+    "composition": {
+      "Gd": 2,
+      "O": 3
+    },
+    "description": "Tipičan oksid gadolinijuma.",
+    "uses": "Optički materijali.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Gadolinium(III)_oxide",
+    "tags": [
+      "oksid",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "GeO2",
+    "name": "Germanium Dioxide",
+    "name_sr": "Germanijum Dioksid",
+    "composition": {
+      "Ge": 1,
+      "O": 2
+    },
+    "description": "Dioksid germanijuma.",
+    "uses": "Optička vlakna.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Germanium_dioxide",
+    "tags": [
+      "oksid",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "H2CO3",
+    "name": "Carbonic Acid",
+    "name_sr": "Ugljena Kiselina",
+    "composition": {
+      "H": 2,
+      "C": 1,
+      "O": 3
+    },
+    "description": "Slaba kiselina nastala rastvaranjem CO2 u vodi.",
+    "uses": "Gazirana pića, hemijska ravnoteža u vodi.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Carbonic_acid",
+    "tags": [
+      "kiselina",
+      "neorganska",
+      "skola"
+    ],
+    "school": true,
+    "school_level": "Srednji"
+  },
+  {
+    "formula": "H2O",
+    "name": "Water",
+    "name_sr": "Voda",
+    "composition": {
+      "H": 2,
+      "O": 1
+    },
+    "description": "Voda je najrasprostranjenija tečnost na Zemlji i osnova svakog živog bića. Polarni molekul koji gradi vodonične veze, što mu daje visoku tačku ključanja i specifičnu toplotu. Pokriva oko 71% površine Zemlje.",
+    "uses": "Piće, kuvanje, industrija, poljoprivreda, rashladni sistemi, rastvarač za hemijske reakcije, hidro-električna energija.",
+    "structure_description": "Savijeni molekul (bent), ugao H-O-H ≈ 104.5°, polaran",
+    "state_at_stp": "liquid",
+    "color": "bezbojna",
+    "melting_point_k": 273.15,
+    "boiling_point_k": 373.15,
+    "molar_mass": 18.015,
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Water",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Water_molecule_3D.svg/1200px-Water_molecule_3D.svg.png",
+    "tags": [
+      "osnovna",
+      "neorganska",
+      "rastvarač"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "H2O2",
+    "name": "Hydrogen Peroxide",
+    "name_sr": "Vodonik Peroksid",
+    "composition": {
+      "H": 2,
+      "O": 2
+    },
+    "description": "Vodonik peroksid je bledo plava tečnost, snažan oksidans i antiseptik. Nestabilan — raspada se na vodu i kiseonik. 3% rastvor se koristi kao antiseptik za rane, dok se 30% i 90% rastvori koriste u industrijskim i raketnim gorivima.",
+    "uses": "Antiseptik, dezinfekcija, beljenje tkanina i kose, gorivo za rakete, sinteza organskih peroksida.",
+    "structure_description": "Prekidna struktura (skew), ugao H-O-O-H ≈ 111.5°",
+    "state_at_stp": "liquid",
+    "color": "bledo plava",
+    "melting_point_k": 272.74,
+    "boiling_point_k": 423.35,
+    "molar_mass": 34.014,
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Hydrogen_peroxide",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Hydrogen-peroxide-3D-balls.png/1200px-Hydrogen-peroxide-3D-balls.png",
+    "tags": [
+      "neorganska",
+      "oksidans",
+      "antiseptik"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "H2S",
+    "name": "Hydrogen Sulfide",
+    "name_sr": "Vodonik Sulfid",
+    "composition": {
+      "H": 2,
+      "S": 1
+    },
+    "description": "Vodonik sulfid je bezbojni gas s karakterističnim mirisom pokvarenih jaja. Veoma otrovan — paralizuje čulo mirisa pri visokim koncentracijama. Nastaje razlaganjem organskih materija koje sadrže sumpor. Kisela kiselina u vodi (H2S).",
+    "uses": "Sinteza sumpornih jedinjenja, hemijska analiza (taloženje metalni sulfida), geotermalni energetski sistemi, petrohemija.",
+    "structure_description": "Savijeni molekul (bent), ugao H-S-H ≈ 92°",
+    "state_at_stp": "gas",
+    "color": "bezbojna",
+    "melting_point_k": 187.67,
+    "boiling_point_k": 213.6,
+    "molar_mass": 34.08,
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Hydrogen_sulfide",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Hydrogen-sulfide-3D-vdW.png/800px-Hydrogen-sulfide-3D-vdW.png",
+    "tags": [
+      "gas",
+      "toksičan",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "H2SO3",
+    "name": "Sulfurous Acid",
+    "name_sr": "Sumporasta Kiselina",
+    "composition": {
+      "H": 2,
+      "S": 1,
+      "O": 3
+    },
+    "description": "Slaba i nestabilna kiselina izvedena iz SO2.",
+    "uses": "Redoks reakcije, školska hemija.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Sulfurous_acid",
+    "tags": [
+      "kiselina",
+      "neorganska",
+      "skola"
+    ],
+    "school": true,
+    "school_level": "Srednji"
+  },
+  {
+    "formula": "H2SO4",
+    "name": "Sulfuric Acid",
+    "name_sr": "Sumporna Kiselina",
+    "composition": {
+      "H": 2,
+      "S": 1,
+      "O": 4
+    },
+    "description": "Sumporna kiselina je najproizvođenija industrijska hemikalija na svetu. Snažna, korozivna kiselina visokog viskoziteta. Kontakt sa kožom uzrokuje teške opekotine jer ima snažan dehidracijski efekat. Koristi se kao kontejnerska kiselina u velikoj količini industrija.",
+    "uses": "Đubriva (superfosfat), akumulatori, rafinerisanje nafte, sinteza eksploziva, plastike, viskoza, lekova, gume, boja.",
+    "structure_description": "Tetrahedralna S sa dve O-H i dve S=O grupe, tetrahedral ugao O-S-O",
+    "state_at_stp": "liquid",
+    "color": "bezbojna",
+    "melting_point_k": 283.46,
+    "boiling_point_k": 610,
+    "molar_mass": 98.072,
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Sulfuric_acid",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Sulfuric-acid-3D-vdW.png/800px-Sulfuric-acid-3D-vdW.png",
+    "tags": [
+      "kiselina",
+      "industrijska",
+      "oksidans",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "H2Se",
+    "name": "Hydrogen Selenide",
+    "name_sr": "Vodonik Selenid",
+    "composition": {
+      "H": 2,
+      "Se": 1
+    },
+    "description": "Vodonik selenid je bezbojni, veoma toksični gas neprijatnog mirisa. Najjednostavniji i najvažniji spoj selena sa vodonom. Toksičniji od H2S. Koristi se u sintezi poluprovodničkih materijala.",
+    "uses": "Sinteza selenida poluprovodnika (ZnSe, CdSe), MOCVD tehnike nanošenja tankih filmova, istraživanja.",
+    "structure_description": "Savijeni molekul analogno H2O i H2S",
+    "state_at_stp": "gas",
+    "color": "bezbojna",
+    "melting_point_k": 207.44,
+    "boiling_point_k": 231.9,
+    "molar_mass": 80.976,
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Hydrogen_selenide",
+    "image_url": null,
+    "tags": [
+      "gas",
+      "toksičan",
+      "neorganska",
+      "halogenovodonik"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "H2SiO3",
+    "name": "Metasilicic Acid",
+    "name_sr": "Metasilicijumska Kiselina",
+    "composition": {
+      "H": 2,
+      "Si": 1,
+      "O": 3
+    },
+    "description": "Slaba silicijumska kiselina (teorijski model rastvora).",
+    "uses": "Školska klasifikacija kiselina i soli.",
+    "confidence_level": "theoretical",
+    "confidence_source": "textbook_model",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Silicic_acid",
+    "tags": [
+      "kiselina",
+      "neorganska",
+      "skola"
+    ],
+    "school": true,
+    "school_level": "Srednji"
+  },
+  {
+    "formula": "H3AsO4",
+    "name": "Arsenic Acid",
+    "name_sr": "Arsenna Kiselina",
+    "composition": {
+      "H": 3,
+      "As": 1,
+      "O": 4
+    },
+    "description": "Kiselina arsena (+5).",
+    "uses": "Hemijska sinteza.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Arsenic_acid",
+    "tags": [
+      "kiselina",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "H3PO4",
+    "name": "Phosphoric Acid",
+    "name_sr": "Fosforna Kiselina",
+    "composition": {
+      "H": 3,
+      "P": 1,
+      "O": 4
+    },
+    "description": "Fosforna kiselina je srednje jaka kiselina, bez boje i mirisa. Koristi se kao zakiseljivač u bezalkoholnim pićima (Coca Cola). Osnova za sintezu fosfatnih đubriva i detergenta. Biomolekuli (DNK, RNK, ATP) sadrže fosfatne grupe.",
+    "uses": "Zakiseljivač u hrani i pićima, đubriva (monoamonijum fosfat), anti-rđa tretman metala, dentalni cement, deterdženti.",
+    "structure_description": "Tetrahedarska P sa tri OH i jednom P=O grupom",
+    "state_at_stp": "liquid",
+    "color": "bezbojna",
+    "melting_point_k": 315.55,
+    "boiling_point_k": 431,
+    "molar_mass": 97.994,
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Phosphoric_acid",
+    "image_url": null,
+    "tags": [
+      "kiselina",
+      "prehrambena",
+      "fertilizer",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "HBr",
+    "name": "Hydrogen Bromide",
+    "name_sr": "Bromovodonik",
+    "composition": {
+      "H": 1,
+      "Br": 1
+    },
+    "description": "Bromovodonik je bezbojni gas sa oštrim mirisom, koji se u vodi rastvara dajući bromovodonič​nu kiselinu — jaču od HCl. Koristi se u organskoj sintezi kao nukleofil za adiciju na alkene i alkinee.",
+    "uses": "Sinteza organskih bromida, organska sinteza, farmaceutska industrija, analitička hemija.",
+    "structure_description": "Linearni polarni molekul H-Br",
+    "state_at_stp": "gas",
+    "color": "bezbojna",
+    "melting_point_k": 186.35,
+    "boiling_point_k": 206.45,
+    "molar_mass": 80.912,
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Hydrogen_bromide",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Hydrogen-bromide-3D-vdW.png/800px-Hydrogen-bromide-3D-vdW.png",
+    "tags": [
+      "kiselina",
+      "halogenovodonikovakiselina",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "HCN",
+    "name": "Hydrogen Cyanide",
+    "name_sr": "Cijanovodonična Kiselina",
+    "composition": {
+      "H": 1,
+      "C": 1,
+      "N": 1
+    },
+    "description": "Vrlo toksična slaba kiselina.",
+    "uses": "Industrijska sinteza, laboratorije (strogo kontrolisano).",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Hydrogen_cyanide",
+    "tags": [
+      "kiselina",
+      "toksičan",
+      "neorganska"
+    ],
+    "school": true,
+    "school_level": "Srednji"
+  },
+  {
+    "formula": "HCl",
+    "name": "Hydrogen Chloride",
+    "name_sr": "Hlorovodonik / Hlorovodonična Kiselina",
+    "composition": {
+      "H": 1,
+      "Cl": 1
+    },
+    "description": "Hlorovodonik je bezbojni gas oštrog mirisa koji se u vodi rastvara dajući hlorovodonič​nu kiselinu (HCl(aq)), jaku mineralnu kiselinu. Prirodno prisutan u čovekovom želucu (pH≈1.5–3.5) kao deo probavnog sokova.",
+    "uses": "Sinteza PVC-a, čišćenje metala, pH regulacija, prehrambena industrija, sinteza lekova, priprema neorganskih hlorida.",
+    "structure_description": "Linearni polarni molekul, jedan kovalentni H-Cl bond",
+    "state_at_stp": "gas",
+    "color": "bezbojna",
+    "melting_point_k": 158.98,
+    "boiling_point_k": 188.13,
+    "molar_mass": 36.461,
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Hydrogen_chloride",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Hydrogen-chloride-3D-vdW.png/800px-Hydrogen-chloride-3D-vdW.png",
+    "tags": [
+      "kiselina",
+      "halogenovodonikovakiselina",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "HClO",
+    "name": "Hypochlorous Acid",
+    "name_sr": "Hipohlorasta Kiselina",
+    "composition": {
+      "H": 1,
+      "Cl": 1,
+      "O": 1
+    },
+    "description": "Slaba oksidujuća kiselina hlora.",
+    "uses": "Dezinfekcija i beljenje.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Hypochlorous_acid",
+    "tags": [
+      "kiselina",
+      "oksidans",
+      "neorganska"
+    ],
+    "school": true,
+    "school_level": "Srednji"
+  },
+  {
+    "formula": "HClO3",
+    "name": "Chloric Acid",
+    "name_sr": "Hlorna Kiselina",
+    "composition": {
+      "H": 1,
+      "Cl": 1,
+      "O": 3
+    },
+    "description": "Jaka oksidaciona kiselina.",
+    "uses": "Sinteza hlorata.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Chloric_acid",
+    "tags": [
+      "kiselina",
+      "oksidans",
+      "neorganska"
+    ],
+    "school": true,
+    "school_level": "Srednji"
+  },
+  {
+    "formula": "HClO4",
+    "name": "Perchloric Acid",
+    "name_sr": "Perhlorna Kiselina",
+    "composition": {
+      "H": 1,
+      "Cl": 1,
+      "O": 4
+    },
+    "description": "Vrlo jaka kiselina i oksidans.",
+    "uses": "Analitička hemija, laboratorije.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Perchloric_acid",
+    "tags": [
+      "kiselina",
+      "oksidans",
+      "neorganska"
+    ],
+    "school": true,
+    "school_level": "Srednji"
+  },
+  {
+    "formula": "HF",
+    "name": "Hydrogen Fluoride",
+    "name_sr": "Fluorovodonik",
+    "composition": {
+      "H": 1,
+      "F": 1
+    },
+    "description": "Fluorovodonik je bezbojni, isparljivi, visoko korozivni gas ili tečnost. Veoma jak agens za baklovenje stakla i opasna otrovana supstanca koja uzrokuje teške opekotine. Vodeni rastvor je fluorovodonična kiselina (slaba kiselina, ali izuzetno opasna).",
+    "uses": "Baklovenje stakla, sinteza freona, rafinisanje uranijuma (UF6), kataliza u petrohemiji, sinteza farmaceutika.",
+    "structure_description": "Linearni molekul, jaka vodonična veza između molekula",
+    "state_at_stp": "gas",
+    "color": "bezbojna",
+    "melting_point_k": 189.6,
+    "boiling_point_k": 292.67,
+    "molar_mass": 20.006,
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Hydrogen_fluoride",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Hydrogen-fluoride-3D-vdW.png/800px-Hydrogen-fluoride-3D-vdW.png",
+    "tags": [
+      "halogenovodonikovakiselina",
+      "neorganska",
+      "opasan"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "HI",
+    "name": "Hydrogen Iodide",
+    "name_sr": "Jodovodonik",
+    "composition": {
+      "H": 1,
+      "I": 1
+    },
+    "description": "Jodovodonik je bezbojni do žućkasti gas koji u vodi daje jodovodonič​nu kiselinu — najjači od halogenovodoničnih kiselina. Reduktivno sredstvo, termički nestabilan na visokim temperaturama.",
+    "uses": "Organska sinteza (adicija na alkene), reduktivni agens, farmaceutska sinteza, analitička hemija.",
+    "structure_description": "Linearni polarni molekul H-I",
+    "state_at_stp": "gas",
+    "color": "bezbojna",
+    "melting_point_k": 222.38,
+    "boiling_point_k": 237.55,
+    "molar_mass": 127.912,
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Hydrogen_iodide",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Hydrogen-iodide-3D-vdW.png/800px-Hydrogen-iodide-3D-vdW.png",
+    "tags": [
+      "kiselina",
+      "halogenovodonikovakiselina",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "HNO2",
+    "name": "Nitrous Acid",
+    "name_sr": "Azotasta Kiselina",
+    "composition": {
+      "H": 1,
+      "N": 1,
+      "O": 2
+    },
+    "description": "Slaba i nestabilna kiselina azota u oks. stanju +3.",
+    "uses": "Diazotizacija u organskoj hemiji.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Nitrous_acid",
+    "tags": [
+      "kiselina",
+      "neorganska"
+    ],
+    "school": true,
+    "school_level": "Srednji"
+  },
+  {
+    "formula": "HNO3",
+    "name": "Nitric Acid",
+    "name_sr": "Azotna Kiselina",
+    "composition": {
+      "H": 1,
+      "N": 1,
+      "O": 3
+    },
+    "description": "Azotna kiselina je snažna mineralna kiselina i jaki oksidans. Bezbojni (sveza) do žuta (stara, zbog NO2) korozivna tečnost. Jedna od tri najvažnije industrijske kiseline (sa H2SO4 i HCl). Reaguje bumo sa metalima i organskim supstancama.",
+    "uses": "Sinteza đubriva (amonijum nitrat), eksplozivi (TNT, nitroglicerin), boje, farmaceutici, metalurgija (passivacija).",
+    "structure_description": "Planarna molekula, O=N-OH, N u oksidacionom stepenu +5",
+    "state_at_stp": "liquid",
+    "color": "bezbojna do žuta",
+    "melting_point_k": 231.55,
+    "boiling_point_k": 356,
+    "molar_mass": 63.012,
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Nitric_acid",
+    "image_url": null,
+    "tags": [
+      "kiselina",
+      "oksidans",
+      "industrijska",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "HeF2",
+    "name": "Helium Difluoride",
+    "name_sr": "Helijum Difluorid",
+    "composition": {
+      "He": 1,
+      "F": 2
+    },
+    "description": "Helijum difluorid je teorijsko jedinjenje helijuma i fluora koje ne postoji pod normalnim uslovima. Računske hemije ukazuju da HeF2 bi zahtevalo izuzetan visok pritisak (megabar opseg) za stabilizaciju. Osnova je za naučna istraživanja granica hemijske vezivne teorije.",
+    "uses": "Teorijsko istraživanje, testiranje granica hemijske veze i teorije plemenitih gasova, potencijalna primena pri mega-pritiscima.",
+    "structure_description": "Predviđena linearna geometrija analogna XeF2, ali sa izrazito slabim He-F vezama",
+    "state_at_stp": "solid",
+    "color": "bezbojna (predviđena)",
+    "melting_point_k": null,
+    "boiling_point_k": null,
+    "molar_mass": 38.0,
+    "confidence_level": "theoretical",
+    "confidence_source": "computational_chemistry",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Helium_compounds",
+    "image_url": null,
+    "tags": [
+      "teorijsko",
+      "plemeniti gas",
+      "halogenidum",
+      "egzotično"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "HfO2",
+    "name": "Hafnium Oxide",
+    "name_sr": "Hafnijum Oksid",
+    "composition": {
+      "Hf": 1,
+      "O": 2
+    },
+    "description": "Dioksid hafnijuma.",
+    "uses": "Mikroelektronika.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Hafnium(IV)_oxide",
+    "tags": [
+      "oksid",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "HgCl2",
+    "name": "Mercury(II) Chloride",
+    "name_sr": "Živa(II) Hlorid",
+    "composition": {
+      "Hg": 1,
+      "Cl": 2
+    },
+    "description": "Živa(II) hlorid je beli kristalni čvrsti materijal, visoko toksičan. Nekada zvani sublim žive — korisćen istorijski kao antiseptik i otrovi. Jedna od rastvornih živinih jedinjenja. Dendad zbog visoke toksičnosti žive.",
+    "uses": "Istorijski: antiseptik, konzervans. Danas: hemijska sinteza, analitička hemija, elektrohemija (kalomela elektroda), istraživanja.",
+    "structure_description": "Linearni Hg molekuli sa dve Hg-Cl veze (kovalentne, ne ionske), Cl-Hg-Cl",
+    "state_at_stp": "solid",
+    "color": "bela",
+    "melting_point_k": 550.65,
+    "boiling_point_k": 576.15,
+    "molar_mass": 271.52,
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Mercury(II)_chloride",
+    "image_url": null,
+    "tags": [
+      "toksičan",
+      "živa",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "Ho2O3",
+    "name": "Holmium Oxide",
+    "name_sr": "Holmijum Oksid",
+    "composition": {
+      "Ho": 2,
+      "O": 3
+    },
+    "description": "Tipičan oksid holmijuma.",
+    "uses": "Laserski materijali.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Holmium(III)_oxide",
+    "tags": [
+      "oksid",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "IF7",
+    "name": "Iodine Heptafluoride",
+    "name_sr": "Jod Heptafluorid",
+    "composition": {
+      "I": 1,
+      "F": 7
+    },
+    "description": "Jod heptafluorid je jedini heptafluorid halogena. Pentagonalno bipiramidalnogeometrija. I je u oksidacionom stepenu +7. Veoma jako fluorinirajuće sredstvo. Jod ima najvišu valencu od svih halogena zbog dostupnih d orbitala.",
+    "uses": "Sinteza jonskih tečnosti, istraživanja hemije halogena, fluorinisanje organskih jedinjenja.",
+    "structure_description": "Pentagonalna bipiramidalna geometrija, sp3d3 I, svih 7 IF veza jednake dužine",
+    "state_at_stp": "gas",
+    "color": "bezbojna",
+    "melting_point_k": 279.35,
+    "boiling_point_k": 277.35,
+    "molar_mass": 259.894,
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Iodine_heptafluoride",
+    "image_url": null,
+    "tags": [
+      "halogenidum",
+      "oksidans",
+      "halogena hemija",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "In2O3",
+    "name": "Indium Oxide",
+    "name_sr": "Indijum Oksid",
+    "composition": {
+      "In": 2,
+      "O": 3
+    },
+    "description": "Oksid indijuma.",
+    "uses": "ITO premazi.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Indium(III)_oxide",
+    "tags": [
+      "oksid",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "IrO2",
+    "name": "Iridium Dioxide",
+    "name_sr": "Iridijum Dioksid",
+    "composition": {
+      "Ir": 1,
+      "O": 2
+    },
+    "description": "Dioksid iridijuma.",
+    "uses": "Elektrode i kataliza.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Iridium(IV)_oxide",
+    "tags": [
+      "oksid",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "K2CO3",
+    "name": "Potassium Carbonate",
+    "name_sr": "Kalijum Karbonat",
+    "composition": {
+      "K": 2,
+      "C": 1,
+      "O": 3
+    },
+    "description": "Bazna so poznata kao potaša.",
+    "uses": "Staklo, sapuni, hemijska industrija.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Potassium_carbonate",
+    "tags": [
+      "so",
+      "bazna so",
+      "neorganska"
+    ],
+    "school": true,
+    "school_level": "Srednji"
+  },
+  {
+    "formula": "K2Cr2O7",
+    "name": "Potassium Dichromate",
+    "name_sr": "Kalijum Dikromat",
+    "composition": {
+      "K": 2,
+      "Cr": 2,
+      "O": 7
+    },
+    "description": "Jak oksidans poznat u školskim redoks reakcijama.",
+    "uses": "Redoks titracije.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Potassium_dichromate",
+    "tags": [
+      "so",
+      "oksidans",
+      "neorganska",
+      "skola"
+    ],
+    "school": true,
+    "school_level": "Srednji"
+  },
+  {
+    "formula": "K2SO4",
+    "name": "Potassium Sulfate",
+    "name_sr": "Kalijum Sulfat",
+    "composition": {
+      "K": 2,
+      "S": 1,
+      "O": 4
+    },
+    "description": "Kalijumovo đubrivo bez hlora.",
+    "uses": "Poljoprivreda.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Potassium_sulfate",
+    "tags": [
+      "so",
+      "fertilizer",
+      "neorganska"
+    ],
+    "school": true,
+    "school_level": "Srednji"
+  },
+  {
+    "formula": "K3PO4",
+    "name": "Potassium Phosphate",
+    "name_sr": "Kalijum Fosfat",
+    "composition": {
+      "K": 3,
+      "P": 1,
+      "O": 4
+    },
+    "description": "Fosfatna so kalijuma.",
+    "uses": "Prehrambena i hemijska industrija.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Tripotassium_phosphate",
+    "tags": [
+      "so",
+      "neorganska"
+    ],
+    "school": true,
+    "school_level": "Srednji"
+  },
+  {
+    "formula": "KCl",
+    "name": "Potassium Chloride",
+    "name_sr": "Kalijum Hlorid",
+    "composition": {
+      "K": 1,
+      "Cl": 1
+    },
+    "description": "Kalijum hlorid je bela kristalna so sličnih osobina kuhinjskoj soli. Esencijalni elektrolit. Koristi se u đubrivima (kalijum je makroelement za biljke) i medicini. Može izazvati srčani zastoj pri intravenoznoj primeni — koristi se u smrtonosnim injekcijama.",
+    "uses": "Đubriva (MOP - murijat of potash), medicina (kalijumovi elektroliti), prehrambena industrija (zamena soli), hemijska industrija.",
+    "structure_description": "Jonska rešetka FCC (NaCl struktura), K+ i Cl- joni",
+    "state_at_stp": "solid",
+    "color": "bela",
+    "melting_point_k": 1044,
+    "boiling_point_k": 1693,
+    "molar_mass": 74.551,
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Potassium_chloride",
+    "image_url": null,
+    "tags": [
+      "so",
+      "fertilizer",
+      "jonska",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "KHCO3",
+    "name": "Potassium Bicarbonate",
+    "name_sr": "Kalijum Hidrogenkarbonat",
+    "composition": {
+      "K": 1,
+      "H": 1,
+      "C": 1,
+      "O": 3
+    },
+    "description": "Kalijumova hidrogenkarbonatna so.",
+    "uses": "Prehrambena industrija, fungicid.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Potassium_bicarbonate",
+    "tags": [
+      "so",
+      "neorganska"
+    ],
+    "school": true,
+    "school_level": "Srednji"
+  },
+  {
+    "formula": "KI",
+    "name": "Potassium Iodide",
+    "name_sr": "Kalijum Jodid",
+    "composition": {
+      "K": 1,
+      "I": 1
+    },
+    "description": "Jodidna so kalijuma.",
+    "uses": "Zaštita štitne žlezde, laboratorije.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Potassium_iodide",
+    "tags": [
+      "so",
+      "neorganska"
+    ],
+    "school": true,
+    "school_level": "Srednji"
+  },
+  {
+    "formula": "KNO3",
+    "name": "Potassium Nitrate",
+    "name_sr": "Kalijum Nitrat",
+    "composition": {
+      "K": 1,
+      "N": 1,
+      "O": 3
+    },
+    "description": "Poznat kao šalitra.",
+    "uses": "Đubriva, pirotehnika.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Potassium_nitrate",
+    "tags": [
+      "so",
+      "fertilizer",
+      "neorganska"
+    ],
+    "school": true,
+    "school_level": "Srednji"
+  },
+  {
+    "formula": "KOH",
+    "name": "Potassium Hydroxide",
+    "name_sr": "Kalijum Hidroksid",
+    "composition": {
+      "K": 1,
+      "O": 1,
+      "H": 1
+    },
+    "description": "Jaka baza poznata kao kaustična potasa.",
+    "uses": "Sapun, elektroliti, laboratorijska hemija.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Potassium_hydroxide",
+    "tags": [
+      "baza",
+      "neorganska"
+    ],
+    "school": true,
+    "school_level": "Srednji"
+  },
+  {
+    "formula": "KrF2",
+    "name": "Krypton Difluoride",
+    "name_sr": "Kripton Difluorid",
+    "composition": {
+      "Kr": 1,
+      "F": 2
+    },
+    "description": "Kripton difluorid je nestabilno jedinjenje plemenitog gasa kriptona sa fluorom. Jaki oksidans, termodinamički nestabilan ali kinetički stabilan na niskim temperaturama. Dokaz da plemeniti gasovi mogu formirati hemijska jedinjenja.",
+    "uses": "Hemijska istraživanja, sinteza kriptonovih jedinjenja, istraživanja fluorisanja visoko reaktivnih molekula.",
+    "structure_description": "Linearni F-Kr-F molekul, sp3d hibridizacija na Kr, 3 para slobodnih elektrona",
+    "state_at_stp": "solid",
+    "color": "bezbojna",
+    "melting_point_k": 262.15,
+    "boiling_point_k": 388.15,
+    "molar_mass": 122.795,
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Krypton_difluoride",
+    "image_url": null,
+    "tags": [
+      "plemeniti gas",
+      "halogenidum",
+      "oksidans",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "La2O3",
+    "name": "Lanthanum Oxide",
+    "name_sr": "Lantan Oksid",
+    "composition": {
+      "La": 2,
+      "O": 3
+    },
+    "description": "Tipičan oksid lantana.",
+    "uses": "Optičko staklo.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Lanthanum(III)_oxide",
+    "tags": [
+      "oksid",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "Li2O",
+    "name": "Lithium Oxide",
+    "name_sr": "Litijum Oksid",
+    "composition": {
+      "Li": 2,
+      "O": 1
+    },
+    "description": "Litijum oksid je bela kristalna bazna čvrsta supstanca. Nastaje direktnim sagorevanjem litijuma na vazduhu (normalno nastaje Li2O2). Koristi se kao komponenta u keramikama i staklima za nuklearne fuzije.",
+    "uses": "Nuklearna fuzija (uzgajanje tricijuma iz Li-6), keramičko i optičko staklo visoke performanse, sinteza Li2CO3.",
+    "structure_description": "Anti-fluorit kristalna struktura, Li+ u tetaedarskim mestima O2- rešetke",
+    "state_at_stp": "solid",
+    "color": "bela",
+    "melting_point_k": 1711.15,
+    "boiling_point_k": null,
+    "molar_mass": 29.881,
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Lithium_oxide",
+    "image_url": null,
+    "tags": [
+      "oksid",
+      "bazni oksid",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "LiF",
+    "name": "Lithium Fluoride",
+    "name_sr": "Litijum Fluorid",
+    "composition": {
+      "Li": 1,
+      "F": 1
+    },
+    "description": "Litijum fluorid je najjednostavnija litijumova so, bela kristalna čvrsta supstanca. Ima najniži indeks prelamanja i najširu propustnost u UV-IR opsegu od svih kristala. Topljivi (tečni) LiF i BeF2 čine rastvor za torijumove reaktore sa tečnim fluoridima (MSRE).",
+    "uses": "IR i UV optika (optički prozori i leće), scintilacioni kristali za detekciju jonizujućeg zraka, tečni flotni reaktori (MSRE).",
+    "structure_description": "NaCl-tip jonske rešetke, Li+ i F- joni, koordinacioni broj 6",
+    "state_at_stp": "solid",
+    "color": "bela",
+    "melting_point_k": 1121.35,
+    "boiling_point_k": 1949,
+    "molar_mass": 25.939,
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Lithium_fluoride",
+    "image_url": null,
+    "tags": [
+      "optika",
+      "kristal",
+      "jonska",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "Lu2O3",
+    "name": "Lutetium Oxide",
+    "name_sr": "Lutecijum Oksid",
+    "composition": {
+      "Lu": 2,
+      "O": 3
+    },
+    "description": "Tipičan oksid lutecijuma.",
+    "uses": "Scintilatori.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Lutetium(III)_oxide",
+    "tags": [
+      "oksid",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "Mg(OH)2",
+    "name": "Magnesium Hydroxide",
+    "name_sr": "Magnezijum Hidroksid",
+    "composition": {
+      "Mg": 1,
+      "O": 2,
+      "H": 2
+    },
+    "description": "Slabo rastvorna baza poznata i kao antacid.",
+    "uses": "Antacid, neutralizacija kiselina.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Magnesium_hydroxide",
+    "tags": [
+      "baza",
+      "neorganska"
+    ],
+    "school": true,
+    "school_level": "Srednji"
+  },
+  {
+    "formula": "Mg3(PO4)2",
+    "name": "Magnesium Phosphate",
+    "name_sr": "Magnezijum Fosfat",
+    "composition": {
+      "Mg": 3,
+      "P": 2,
+      "O": 8
+    },
+    "description": "Fosfatna so magnezijuma.",
+    "uses": "Prehrambeni aditivi, farmacija.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Magnesium_phosphate",
+    "tags": [
+      "so",
+      "neorganska"
+    ],
+    "school": true,
+    "school_level": "Srednji"
+  },
+  {
+    "formula": "MgCl2",
+    "name": "Magnesium Chloride",
+    "name_sr": "Magnezijum Hlorid",
+    "composition": {
+      "Mg": 1,
+      "Cl": 2
+    },
+    "description": "So magnezijuma rastvorna u vodi.",
+    "uses": "Hemijska industrija, proizvodnja Mg metala.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Magnesium_chloride",
+    "tags": [
+      "so",
+      "neorganska"
+    ],
+    "school": true,
+    "school_level": "Srednji"
+  },
+  {
+    "formula": "MgO",
+    "name": "Magnesium Oxide",
+    "name_sr": "Magnezijum Oksid (Periklas)",
+    "composition": {
+      "Mg": 1,
+      "O": 1
+    },
+    "description": "Magnezijum oksid (periklas) je beli mineral sa jonskom rešetkom, visokim tačkama topljenja i vatrostalnim osobinama. Koristi se u vatrostalnoj industriji. U medicinskim se koristi kao antacid i laksativ (magnezijeva sol).",
+    "uses": "Vatrostalni materijali (krematorij, čelična industrija), antacid (magnezijeva mleko za kiseli stomak), električni izolator (otporan na toplotu), plastike.",
+    "structure_description": "NaCl-tip jonske rešetke, Mg2+ i O2- joni, koordinacioni broj 6",
+    "state_at_stp": "solid",
+    "color": "bela",
+    "melting_point_k": 3125,
+    "boiling_point_k": 3870,
+    "molar_mass": 40.304,
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Magnesium_oxide",
+    "image_url": null,
+    "tags": [
+      "vatrostalni",
+      "antacid",
+      "jonska",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "MgSO4",
+    "name": "Magnesium Sulfate",
+    "name_sr": "Magnezijum Sulfat",
+    "composition": {
+      "Mg": 1,
+      "S": 1,
+      "O": 4
+    },
+    "description": "Poznat i kao gorka so (epsom).",
+    "uses": "Medicina, poljoprivreda.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Magnesium_sulfate",
+    "tags": [
+      "so",
+      "neorganska"
+    ],
+    "school": true,
+    "school_level": "Srednji"
+  },
+  {
+    "formula": "MnO2",
+    "name": "Manganese Dioxide",
+    "name_sr": "Mangan Dioksid",
+    "composition": {
+      "Mn": 1,
+      "O": 2
+    },
+    "description": "Mangan dioksid je crni do tamno-smeđi mineral koji je prirodno prisutan kao pirolusit. Katalizator u razgradnji H2O2 na vodu i kiseonik. Oksidans u suvim baterijama (cink-ugljen baterije). Koristi se u staklarama za dekolorisanje stakla.",
+    "uses": "Suhe baterije (katoda), katalizator (razgradnja H2O2), pigment, sinteza permanganata, beljenje stakla.",
+    "structure_description": "Rutilna kristalna struktura, svaki Mn okružen sa 6 O u oktaedarskom rasporedu",
+    "state_at_stp": "solid",
+    "color": "crna",
+    "melting_point_k": 808,
+    "boiling_point_k": null,
+    "molar_mass": 86.936,
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Manganese_dioxide",
+    "image_url": null,
+    "tags": [
+      "katalizator",
+      "baterija",
+      "oksid",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "MoO3",
+    "name": "Molybdenum Trioxide",
+    "name_sr": "Molibden Trioksid",
+    "composition": {
+      "Mo": 1,
+      "O": 3
+    },
+    "description": "Najpoznatiji oksid molibdena.",
+    "uses": "Kataliza, pigmenti.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Molybdenum_trioxide",
+    "tags": [
+      "oksid",
+      "neorganska"
+    ],
+    "school": true,
+    "school_level": "Srednji"
+  },
+  {
+    "formula": "N2H2",
+    "name": "Diazene",
+    "name_sr": "Diazen",
+    "composition": {
+      "N": 2,
+      "H": 2
+    },
+    "description": "Diazen (diimin) je nestabilni jedinjenje azota i vodonika sa dvostrukom N=N vezom. Postoji u dva geometrijska izomera: cis (Z) i trans (E). Jako redukciono sredstvo koje se koristi za asimetričnu hidrogenizaciju dvostrukih veza.",
+    "uses": "Enantioselektivna redukcija cis-C=C veza, istraživanje mehanizma reakcija N-N veza.",
+    "structure_description": "Planarni molekul H-N=N-H, cis ili trans izomer, dvostruka N=N veza, sp2 N",
+    "state_at_stp": "gas",
+    "color": "bezbojna",
+    "melting_point_k": null,
+    "boiling_point_k": null,
+    "molar_mass": 30.028,
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Diazene",
+    "image_url": null,
+    "tags": [
+      "nestabilan",
+      "redukcijono sredstvo",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "N2H4",
+    "name": "Hydrazine",
+    "name_sr": "Hidrazin",
+    "composition": {
+      "N": 2,
+      "H": 4
+    },
+    "description": "Hidrazin je bezbojni, toksični, zapaljivi i higroskopni molekul. Slaba baza. Korišćen kao raketno gorivo zbog visokog energetskog sadržaja u reakciji sa oksidansima. Kancerorogen — zamenjuje se bezopasnim alternativama.",
+    "uses": "Raketno gorivo (svemirske letelice, mlaznjaci), sinteza farmaceutika i pesticide, redukcijona sredstvo, u bojama.",
+    "structure_description": "Butifomna struktura, N-N jednostruka veza, svaki N ima dva H i slobodan par",
+    "state_at_stp": "liquid",
+    "color": "bezbojna",
+    "melting_point_k": 275.15,
+    "boiling_point_k": 386.65,
+    "molar_mass": 32.045,
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Hydrazine",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Hydrazine-3D-balls.png/1200px-Hydrazine-3D-balls.png",
+    "tags": [
+      "raketno gorivo",
+      "toksičan",
+      "redukcija"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "N2O",
+    "name": "Nitrous Oxide",
+    "name_sr": "Azot Suboksid (Azot(I) Oksid)",
+    "composition": {
+      "N": 2,
+      "O": 1
+    },
+    "description": "Azot suboksid poznat kao 'rajski gas' — uzrokuje smeh i lagani anestetički efekat. Koristi se u medicini kao blaga anestezija. U motorima sa unutrašnjim sagorevanjem povećava snagu. Greenhouse gas 300x jači od CO2.",
+    "uses": "Medicinska anestezija, sportski automobili (NOS boster), prehrambena industrija (sprej šlag), gasovi staklene bašte (monitorin).",
+    "structure_description": "Linearni N=N=O, analogan CO2, dva N atoma i jedan O",
+    "state_at_stp": "gas",
+    "color": "bezbojna",
+    "melting_point_k": 182.29,
+    "boiling_point_k": 184.67,
+    "molar_mass": 44.013,
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Nitrous_oxide",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Nitrous-oxide-3D-balls.png/1200px-Nitrous-oxide-3D-balls.png",
+    "tags": [
+      "anestezija",
+      "gasovi staklene baste",
+      "gas",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "N2O3",
+    "name": "Dinitrogen Trioxide",
+    "name_sr": "Diazot Trioksid",
+    "composition": {
+      "N": 2,
+      "O": 3
+    },
+    "description": "Kiseli oksid azota (+3).",
+    "uses": "Školska hemija oksida azota.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Dinitrogen_trioxide",
+    "tags": [
+      "oksid",
+      "neorganska",
+      "skola"
+    ],
+    "school": true,
+    "school_level": "Srednji"
+  },
+  {
+    "formula": "N2O5",
+    "name": "Dinitrogen Pentoxide",
+    "name_sr": "Diazot Pentoksid",
+    "composition": {
+      "N": 2,
+      "O": 5
+    },
+    "description": "Kiseli oksid azota (+5).",
+    "uses": "Sinteza nitrata.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Dinitrogen_pentoxide",
+    "tags": [
+      "oksid",
+      "neorganska",
+      "skola"
+    ],
+    "school": true,
+    "school_level": "Srednji"
+  },
+  {
+    "formula": "NH3",
+    "name": "Ammonia",
+    "name_sr": "Amonijak",
+    "composition": {
+      "N": 1,
+      "H": 3
+    },
+    "description": "Amonijak je bezbojni gas sa karakterističnim oštrim mirisom. Jedan od industrijski najvažnijih hemijskih jedinjenja. Haber-Bosh-ovim procesom se sintetiše iz azota i vodonika. Baza u vodenoj rastvoru (pH ~ 11 za 1M).",
+    "uses": "Đubriva (više od 80% proizvedenog amonijaka), rashladni sistemi, čišćenje, sinteza eksploziva, farmaceutici, nylon sintetika.",
+    "structure_description": "Trigonalno-piramidalna struktura, ugao H-N-H ≈ 107°, slobodan elektronski par na azotu",
+    "state_at_stp": "gas",
+    "color": "bezbojna",
+    "melting_point_k": 195.41,
+    "boiling_point_k": 239.82,
+    "molar_mass": 17.031,
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Ammonia",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Ammonia-3D-balls-A.png/1200px-Ammonia-3D-balls-A.png",
+    "tags": [
+      "baza",
+      "gas",
+      "neorganska",
+      "industrijska",
+      "fertilizer"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "NH4Cl",
+    "name": "Ammonium Chloride",
+    "name_sr": "Amonijum Hlorid",
+    "composition": {
+      "N": 1,
+      "H": 4,
+      "Cl": 1
+    },
+    "description": "Amonijumova so, poznata i kao salmijak.",
+    "uses": "Baterije, laboratorijska hemija.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Ammonium_chloride",
+    "tags": [
+      "so",
+      "neorganska"
+    ],
+    "school": true,
+    "school_level": "Srednji"
+  },
+  {
+    "formula": "NH4NO3",
+    "name": "Ammonium Nitrate",
+    "name_sr": "Amonijum Nitrat",
+    "composition": {
+      "N": 2,
+      "H": 4,
+      "O": 3
+    },
+    "description": "Važno azotno đubrivo.",
+    "uses": "Poljoprivreda, hemijska industrija.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Ammonium_nitrate",
+    "tags": [
+      "so",
+      "fertilizer",
+      "neorganska"
+    ],
+    "school": true,
+    "school_level": "Srednji"
+  },
+  {
+    "formula": "NO",
+    "name": "Nitric Oxide",
+    "name_sr": "Azot Monoksid",
+    "composition": {
+      "N": 1,
+      "O": 1
+    },
+    "description": "Azot monoksid je nestabilni radikalni gas (slobodan radikal — ligaradikal). Vazodilatator u kardiovaskularnom sistemu — Nobel nagrada za otkriće (1998). Nastaje u gasnim motorima i iz azota i kiseonika pri visokim temperaturama.",
+    "uses": "Medicinska terapija (inhalacija za plućnu hipertenziju), katalizator u sintezi azotne kiseline (Ostwald proces), signal u biologiji.",
+    "structure_description": "Linearni diatomski molekul N-O sa slobodnim radikalom, paramagnetičan",
+    "state_at_stp": "gas",
+    "color": "bezbojna",
+    "melting_point_k": 109.5,
+    "boiling_point_k": 121.38,
+    "molar_mass": 30.006,
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Nitric_oxide",
+    "image_url": null,
+    "tags": [
+      "radikal",
+      "gas",
+      "biološki glasnik",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "NO2",
+    "name": "Nitrogen Dioxide",
+    "name_sr": "Azot Dioksid",
+    "composition": {
+      "N": 1,
+      "O": 2
+    },
+    "description": "Azot dioksid je crveno-smeđi, toksični gas sa oštrim mirisom koji je značajan zagađivač vazduha. Slobodni radikal (NO2). Nastaje iz NO oksidacijom i u sagorevanjima. Ključan u formiranju fotohemijskog smoga.",
+    "uses": "Sinteza azotne kiseline (Ostwald proces), oksidans u raketnom gorivu (RFNA), intermedijer u hemijskoj industriji.",
+    "structure_description": "Savijeni molekul, ugao O-N-O ≈ 134.1°, slobodan radikal (nespareni elektron na N)",
+    "state_at_stp": "gas",
+    "color": "crveno-smeđa",
+    "melting_point_k": 261.95,
+    "boiling_point_k": 294.3,
+    "molar_mass": 46.005,
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Nitrogen_dioxide",
+    "image_url": null,
+    "tags": [
+      "zagadjivac",
+      "radikal",
+      "gas",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "NOCl",
+    "name": "Nitrosyl Chloride",
+    "name_sr": "Nitrozil Hlorid",
+    "composition": {
+      "N": 1,
+      "O": 1,
+      "Cl": 1
+    },
+    "description": "Mešovito oksihloridno jedinjenje azota.",
+    "uses": "Industrijska sinteza.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Nitrosyl_chloride",
+    "tags": [
+      "neorganska"
+    ],
+    "school": true,
+    "school_level": "Srednji"
+  },
+  {
+    "formula": "Na2CO3",
+    "name": "Sodium Carbonate",
+    "name_sr": "Natrijum Karbonat (Soda Ash)",
+    "composition": {
+      "Na": 2,
+      "C": 1,
+      "O": 3
+    },
+    "description": "Natrijum karbonat (soda pepeo) je bela kristalna so natrijevog anihdrida. Koristi se od antike. Jedna od deset industrijski najvažnijih hemikalija. Baza u vodi (bazičan rastvor). Prirodno prisutan u pepelu biljaka i u soda jezerima.",
+    "uses": "Staklo (60% upotrebe), deterdženti, papirna industrija, omekšavanje vode, sinteza stakla, prehrambena industrija (E500).",
+    "structure_description": "Jonska rešetka, Na+ katjoni i CO3^2- anioni",
+    "state_at_stp": "solid",
+    "color": "bela",
+    "melting_point_k": 1124,
+    "boiling_point_k": null,
+    "molar_mass": 105.988,
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Sodium_carbonate",
+    "image_url": null,
+    "tags": [
+      "karbonat",
+      "industrijska",
+      "baza",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "Na2O",
+    "name": "Sodium Oxide",
+    "name_sr": "Natrijum Oksid",
+    "composition": {
+      "Na": 2,
+      "O": 1
+    },
+    "description": "Natrijum oksid je bela kristalna bazna čvrsta supstanca. Nastaje sagorevanjem natrijuma u ograničenom prisustvu kiseonika. Brzo reaguje sa vodom dajući NaOH i sa CO2 dajući Na2CO3.",
+    "uses": "Staklo industrija (kao izvor Na2O u staklu), hemijska sirovina, međuproizvod.",
+    "structure_description": "Anti-fluorit struktura, Na+ i O2- joni, koordinacioni broj 4:8",
+    "state_at_stp": "solid",
+    "color": "bela",
+    "melting_point_k": 1548,
+    "boiling_point_k": null,
+    "molar_mass": 61.979,
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Sodium_oxide",
+    "image_url": null,
+    "tags": [
+      "oksid",
+      "bazni oksid",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "Na2O2",
+    "name": "Sodium Peroxide",
+    "name_sr": "Natrijum Peroksid",
+    "composition": {
+      "Na": 2,
+      "O": 2
+    },
+    "description": "Peroksid natrijuma.",
+    "uses": "Izvor kiseonika, oksidans.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Sodium_peroxide",
+    "tags": [
+      "peroksid",
+      "neorganska"
+    ],
+    "school": true,
+    "school_level": "Srednji"
+  },
+  {
+    "formula": "Na2SO4",
+    "name": "Sodium Sulfate",
+    "name_sr": "Natrijum Sulfat",
+    "composition": {
+      "Na": 2,
+      "S": 1,
+      "O": 4
+    },
+    "description": "Neutralna sulfatna so natrijuma.",
+    "uses": "Deterdženti, papir, staklo.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Sodium_sulfate",
+    "tags": [
+      "so",
+      "neorganska"
+    ],
+    "school": true,
+    "school_level": "Srednji"
+  },
+  {
+    "formula": "Na3PO4",
+    "name": "Sodium Phosphate",
+    "name_sr": "Natrijum Fosfat",
+    "composition": {
+      "Na": 3,
+      "P": 1,
+      "O": 4
+    },
+    "description": "Bazna fosfatna so.",
+    "uses": "Deterdženti, omekšavanje vode.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Trisodium_phosphate",
+    "tags": [
+      "so",
+      "neorganska"
+    ],
+    "school": true,
+    "school_level": "Srednji"
+  },
+  {
+    "formula": "NaBr",
+    "name": "Sodium Bromide",
+    "name_sr": "Natrijum Bromid",
+    "composition": {
+      "Na": 1,
+      "Br": 1
+    },
+    "description": "Bromidna so natrijuma.",
+    "uses": "Fotografija, hemijska sinteza.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Sodium_bromide",
+    "tags": [
+      "so",
+      "neorganska"
+    ],
+    "school": true,
+    "school_level": "Srednji"
+  },
+  {
+    "formula": "NaCl",
+    "name": "Sodium Chloride",
+    "name_sr": "Natrijum Hlorid (Kuhinjska So)",
+    "composition": {
+      "Na": 1,
+      "Cl": 1
+    },
+    "description": "Kuhinjska so je jonsko jedinjenje sa regularnom kubnom rešetkom (FCC). Esencijalni mineral za ljudski organizam — osmoza i živčani impulsi. Najrasprostranjenija so na Zemlji, prisutna u morskoj vodi (2.5%).",
+    "uses": "Konzervisanje hrane, začin, zimska sole puteva, elektroliza za Cl2 i NaOH (Chlor-Alkali proces), sinteza brojnih natrijumovih jedinjenja.",
+    "structure_description": "Jonska rešetka FCC, svaki Na+ okružen sa 6 Cl- i obratno, koordinacioni broj 6",
+    "state_at_stp": "solid",
+    "color": "bela",
+    "melting_point_k": 1074,
+    "boiling_point_k": 1738,
+    "molar_mass": 58.44,
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Sodium_chloride",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Sodium_chloride_crystal.png/1200px-Sodium_chloride_crystal.png",
+    "tags": [
+      "so",
+      "jonska",
+      "hrana",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "NaHCO3",
+    "name": "Sodium Bicarbonate",
+    "name_sr": "Natrijum Hidrogenkarbonat (Soda Bikarbona)",
+    "composition": {
+      "Na": 1,
+      "H": 1,
+      "C": 1,
+      "O": 3
+    },
+    "description": "Slaba bazna so često korišćena u domaćinstvu.",
+    "uses": "Pekarstvo, antacid, gašenje požara.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Sodium_bicarbonate",
+    "tags": [
+      "so",
+      "skola",
+      "neorganska"
+    ],
+    "school": true,
+    "school_level": "Srednji"
+  },
+  {
+    "formula": "NaN3",
+    "name": "Sodium Azide",
+    "name_sr": "Natrijum Azid",
+    "composition": {
+      "Na": 1,
+      "N": 3
+    },
+    "description": "Natrijum azid je belo kristalno jedinjenje, visoko toksično i eksplozivno. Pri zagrevanju brzo se raspada dajući N2 gas — to je osnova za punjenje auto vazdušnih jastuka (airbag). Reaguje sa kiselinama dajući hidrazoičnu kiselinu (HN3).",
+    "uses": "Vazdušni jastuk automobila (plin generatori), konzervans bioloških uzoraka, sinteza organskih azida, hemijska istraživanja.",
+    "structure_description": "Jonska rešetka, Na+ i N3- joni, azidni jon je linearni: N≡N+-N^2-",
+    "state_at_stp": "solid",
+    "color": "bela",
+    "melting_point_k": 548.15,
+    "boiling_point_k": null,
+    "molar_mass": 65.01,
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Sodium_azide",
+    "image_url": null,
+    "tags": [
+      "eksplozivna",
+      "airbag",
+      "toksičan",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "NaNO3",
+    "name": "Sodium Nitrate",
+    "name_sr": "Natrijum Nitrat",
+    "composition": {
+      "Na": 1,
+      "N": 1,
+      "O": 3
+    },
+    "description": "Nitratna so natrijuma.",
+    "uses": "Đubriva, staklo, prehrana (konzervans).",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Sodium_nitrate",
+    "tags": [
+      "so",
+      "fertilizer",
+      "neorganska"
+    ],
+    "school": true,
+    "school_level": "Srednji"
+  },
+  {
+    "formula": "NaOH",
+    "name": "Sodium Hydroxide",
+    "name_sr": "Natrijum Hidroksid (Kaustična Soda)",
+    "composition": {
+      "Na": 1,
+      "O": 1,
+      "H": 1
+    },
+    "description": "Kaustična soda je bela, kristalna, higroskopna čvrsta baza. Veoma korozivna — sapunifikacija masti (produkcija sapuna). Jedna od najvažnijih industrijskih hemikalija. Rastvara se u vodi uz oslobađanje toplote (egzotermna reakcija).",
+    "uses": "Sapun i deterdženti, papirna industrija (kraft pulpa), tekstil (mercerizacija pamuka), prečišćavanje vode, alumina (Bayer proces).",
+    "structure_description": "Jonska čvrsta supstanca, Na+ i OH- joni",
+    "state_at_stp": "solid",
+    "color": "bela",
+    "melting_point_k": 596,
+    "boiling_point_k": 1661,
+    "molar_mass": 39.997,
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Sodium_hydroxide",
+    "image_url": null,
+    "tags": [
+      "baza",
+      "kaustična",
+      "industrijska",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "Nb2O5",
+    "name": "Niobium Pentoxide",
+    "name_sr": "Niobijum Pentoksid",
+    "composition": {
+      "Nb": 2,
+      "O": 5
+    },
+    "description": "Tipičan oksid niobijuma.",
+    "uses": "Specijalna stakla i elektronika.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Niobium_pentoxide",
+    "tags": [
+      "oksid",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "Nd2O3",
+    "name": "Neodymium Oxide",
+    "name_sr": "Neodijum Oksid",
+    "composition": {
+      "Nd": 2,
+      "O": 3
+    },
+    "description": "Tipičan oksid neodijuma.",
+    "uses": "Magnetni i optički materijali.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Neodymium(III)_oxide",
+    "tags": [
+      "oksid",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "NeF2",
+    "name": "Neon Difluoride",
+    "name_sr": "Neon Difluorid",
+    "composition": {
+      "Ne": 1,
+      "F": 2
+    },
+    "description": "Neon difluorid je teorijsko jedinjenje neona i fluora. Za razliku od helijuma, postoje teorijski dokazi da bi NeF2 mogao biti metastabilan pod visokim pritiskom. Nikada nije sintetizovan, ali DFT (Density Functional Theory) predviđa njegovu moguću egzistenciju pri pritisku >1 Mbar.",
+    "uses": "Teorijsko istraživanje u fizici ultra-visokih pritisaka, testiranje ab-initio proračuna, razumevanje hemije plemenitih gasova.",
+    "structure_description": "Predviđena linearna geometrija F-Ne-F analogno KrF2 i XeF2 ali termodinamički nestabilna",
+    "state_at_stp": "gas",
+    "color": "bezbojna (predviđena)",
+    "melting_point_k": null,
+    "boiling_point_k": null,
+    "molar_mass": 58.0,
+    "confidence_level": "theoretical",
+    "confidence_source": "computational_chemistry",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Neon_compounds",
+    "image_url": null,
+    "tags": [
+      "teorijsko",
+      "plemeniti gas",
+      "halogenidum",
+      "egzotično"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "NiO",
+    "name": "Nickel(II) Oxide",
+    "name_sr": "Nikal(II) Oksid",
+    "composition": {
+      "Ni": 1,
+      "O": 1
+    },
+    "description": "Osnovni oksid nikla.",
+    "uses": "Keramika, baterije.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Nickel(II)_oxide",
+    "tags": [
+      "oksid",
+      "neorganska"
+    ],
+    "school": true,
+    "school_level": "Srednji"
+  },
+  {
+    "formula": "O3",
+    "name": "Ozone",
+    "name_sr": "Ozon",
+    "composition": {
+      "O": 3
+    },
+    "description": "Ozon je alotropski oblik kiseonika i važan je za zaštitu od UV zračenja.",
+    "uses": "Dezinfekcija vode, zaštita ozonskog omotača.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Ozone",
+    "tags": [
+      "gas",
+      "alotrop",
+      "neorganska"
+    ],
+    "school": true,
+    "school_level": "Srednji"
+  },
+  {
+    "formula": "OsO4",
+    "name": "Osmium Tetroxide",
+    "name_sr": "Osmijum Tetroksid",
+    "composition": {
+      "Os": 1,
+      "O": 4
+    },
+    "description": "Osmijum tetroksid je visoko toksična, hlapljiva čvrsta supstanca jarkog mirisa. Os je u oksidacionom stepenu +8 — jedna od retkih supstanci sa oksid. stanjem iznad +6. Korozivni agent koji nagriza sluzokožu i ojos. Jaki oksidans.",
+    "uses": "Biologija: bojenje lipida za elektronski mikroskop, oksidacija dvostrukih veza u organskoj hemiji (cis-diol sinteza), analiza uglja.",
+    "structure_description": "Tetrahedarska geometrija Os sa 4 O, simetričan molekul, Os je u oks. stanju +8",
+    "state_at_stp": "solid",
+    "color": "žuta",
+    "melting_point_k": 313.15,
+    "boiling_point_k": 403.15,
+    "molar_mass": 254.228,
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Osmium_tetroxide",
+    "image_url": null,
+    "tags": [
+      "toksičan",
+      "oksidans",
+      "mikroskop",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "P4O10",
+    "name": "Phosphorus Pentoxide",
+    "name_sr": "Fosfor(V) Oksid",
+    "composition": {
+      "P": 4,
+      "O": 10
+    },
+    "description": "Jako dehidrataciono sredstvo.",
+    "uses": "Sušenje gasova, sinteza fosforne kiseline.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Phosphorus_pentoxide",
+    "tags": [
+      "oksid",
+      "neorganska"
+    ],
+    "school": true,
+    "school_level": "Srednji"
+  },
+  {
+    "formula": "P4O6",
+    "name": "Phosphorus(III) Oxide",
+    "name_sr": "Fosfor(III) Oksid",
+    "composition": {
+      "P": 4,
+      "O": 6
+    },
+    "description": "Kiseli oksid fosfora (+3).",
+    "uses": "Hemijska sinteza.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Phosphorus_trioxide",
+    "tags": [
+      "oksid",
+      "neorganska"
+    ],
+    "school": true,
+    "school_level": "Srednji"
+  },
+  {
+    "formula": "PCl3",
+    "name": "Phosphorus Trichloride",
+    "name_sr": "Fosfor Trihlorid",
+    "composition": {
+      "P": 1,
+      "Cl": 3
+    },
+    "description": "Fosfor trihlorid je bezbojni, toksični gas tečni reagent koji brzo hidrolizuje u vodi dajući HCl i fosforna kiselinu. Važni reagent u organskoj sintezi za unošenje fosfornih i hlornih supstituenta. Upotrebljava se sa oprezom.",
+    "uses": "Sinteza insekticida, organofosfornih jedinjenja, PCl5, POCl3 i lekova, agrikemikalija. Međuproizvod u sintezi pesticida.",
+    "structure_description": "Trigono-piramidalna geometrija, sp3 P, slobodan par na P, ugao Cl-P-Cl ≈ 100°",
+    "state_at_stp": "liquid",
+    "color": "bezbojna",
+    "melting_point_k": 161.15,
+    "boiling_point_k": 349.35,
+    "molar_mass": 137.332,
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Phosphorus_trichloride",
+    "image_url": null,
+    "tags": [
+      "halogenidum",
+      "toksičan",
+      "organska sinteza",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "PbO",
+    "name": "Lead(II) Oxide",
+    "name_sr": "Olovo(II) Oksid (Litarž)",
+    "composition": {
+      "Pb": 1,
+      "O": 1
+    },
+    "description": "Olovo(II) oksid je crvena ili žuta kristalna čvrsta supstanca u zavisnosti od strukture (litarž/masikot). Amfoterski oksid — reaguje i sa kiselinama i sa bazama. Koristi se u olovo-kiselim baterijama i keramičkim glazurama.",
+    "uses": "Pb-kisele akumulatore, keramičke glazure (daje sjaj), staklo (kristalno staklo), stabilizatori PVC-a, boje.",
+    "structure_description": "Tetragonalna (litarž, α-PbO) ili ortorombska (masikot, β-PbO) kristalna struktura",
+    "state_at_stp": "solid",
+    "color": "crvena do žuta",
+    "melting_point_k": 1161,
+    "boiling_point_k": 1745,
+    "molar_mass": 223.2,
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Lead(II)_oxide",
+    "image_url": null,
+    "tags": [
+      "oksid",
+      "baterija",
+      "keramika",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "PbO2",
+    "name": "Lead(IV) Oxide",
+    "name_sr": "Olovo(IV) Oksid",
+    "composition": {
+      "Pb": 1,
+      "O": 2
+    },
+    "description": "Oksid olova u oks. stanju +4.",
+    "uses": "Akumulatori, oksidans.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Lead_dioxide",
+    "tags": [
+      "oksid",
+      "neorganska"
+    ],
+    "school": true,
+    "school_level": "Srednji"
+  },
+  {
+    "formula": "PdCl2",
+    "name": "Palladium(II) Chloride",
+    "name_sr": "Paladijum(II) Hlorid",
+    "composition": {
+      "Pd": 1,
+      "Cl": 2
+    },
+    "description": "Hlorid paladijuma.",
+    "uses": "Kataliza.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Palladium(II)_chloride",
+    "tags": [
+      "so",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "Pr6O11",
+    "name": "Praseodymium Oxide",
+    "name_sr": "Prazeodijum Oksid",
+    "composition": {
+      "Pr": 6,
+      "O": 11
+    },
+    "description": "Stabilan oksid prazeodijuma.",
+    "uses": "Pigmenti i keramika.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Praseodymium(III,IV)_oxide",
+    "tags": [
+      "oksid",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "PtF6",
+    "name": "Platinum Hexafluoride",
+    "name_sr": "Platina Heksafluorid",
+    "composition": {
+      "Pt": 1,
+      "F": 6
+    },
+    "description": "Platina heksafluorid je tamno-crveni, jaki oksidans. Istorijski značajno jedinjenje jer je Neil Bartlett 1962. koristio PtF6 za prvu sintezu jedinjenja plemenitog gasa (O2+[PtF6]-). Ovo je otvorilo celo polje hemije plemenitih gasova.",
+    "uses": "Hemijska istraživanja, oksidacija O2 i Xe (Neil Bartlett eksperiment), sinteza fluornih platinumova jedinjenja, istraživanja.",
+    "structure_description": "Oktaedarska geometrija, Pt u oksidacionom stepenu +6, 6 Pt-F veza",
+    "state_at_stp": "solid",
+    "color": "tamno-crvena",
+    "melting_point_k": 334.65,
+    "boiling_point_k": 342.15,
+    "molar_mass": 309.07,
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Platinum_hexafluoride",
+    "image_url": null,
+    "tags": [
+      "plemeniti metal",
+      "oksidans",
+      "istorijsko",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "PuO2",
+    "name": "Plutonium Dioxide",
+    "name_sr": "Plutonijum Dioksid",
+    "composition": {
+      "Pu": 1,
+      "O": 2
+    },
+    "description": "Najpoznatiji oksid plutonijuma.",
+    "uses": "Nuklearna tehnologija.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Plutonium_dioxide",
+    "tags": [
+      "oksid",
+      "radioaktivna",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "RbCl",
+    "name": "Rubidium Chloride",
+    "name_sr": "Rubidijum Hlorid",
+    "composition": {
+      "Rb": 1,
+      "Cl": 1
+    },
+    "description": "Tipična so rubidijuma.",
+    "uses": "Laboratorijska hemija.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Rubidium_chloride",
+    "tags": [
+      "so",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "Re2O7",
+    "name": "Rhenium(VII) Oxide",
+    "name_sr": "Renijum(VII) Oksid",
+    "composition": {
+      "Re": 2,
+      "O": 7
+    },
+    "description": "Viši oksid renijuma.",
+    "uses": "Kataliza.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Rhenium(VII)_oxide",
+    "tags": [
+      "oksid",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "RhCl3",
+    "name": "Rhodium(III) Chloride",
+    "name_sr": "Rodijum(III) Hlorid",
+    "composition": {
+      "Rh": 1,
+      "Cl": 3
+    },
+    "description": "Hlorid rodijuma.",
+    "uses": "Kataliza.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Rhodium(III)_chloride",
+    "tags": [
+      "so",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "RnF2",
+    "name": "Radon Difluoride",
+    "name_sr": "Radon Difluorid",
+    "composition": {
+      "Rn": 1,
+      "F": 2
+    },
+    "description": "Radon difluorid je jedinjenje radioaktivnog plemenitog gasa radona sa fluorom. Eksperimentalno je potvrđeno da postoji (slično KrF2 i XeF2) jer radon ima još niži jonizacioni potencijal. Kratko poluvreme raspada radona (Rn-222: 3.8 dana) otežava istraživanja.",
+    "uses": "Fundamentalna istraživanja radioaktivnih elemenata, testiranje teorije plemenitih gasova.",
+    "structure_description": "Linearna geometrija F-Rn-F, sp3d hibridizacija, analogna XeF2",
+    "state_at_stp": "solid",
+    "color": "bezbojna",
+    "melting_point_k": null,
+    "boiling_point_k": null,
+    "molar_mass": 260.0,
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Radon_difluoride",
+    "image_url": null,
+    "tags": [
+      "plemeniti gas",
+      "radioaktivna",
+      "halogenidum",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "RuO4",
+    "name": "Ruthenium Tetroxide",
+    "name_sr": "Rutenijum Tetroksid",
+    "composition": {
+      "Ru": 1,
+      "O": 4
+    },
+    "description": "Rutenijum tetroksid je jako oksidujući, nestabili eksplozivni gas. Ru je u oksidacionom stepenu +8. Sličan OsO4 ali reaktivniji. Može eksplodirati pri kontaktu sa organskim materijama. Nastaje u specifičnim oksidacionim uslovima.",
+    "uses": "Oksidacija arena u organskoj sintezi, analiza u hemijskim istraživanjima.",
+    "structure_description": "Tetrahedarska geometrija, Ru u oks. stanju +8, 4 Ru=O veze",
+    "state_at_stp": "gas",
+    "color": "žuta",
+    "melting_point_k": 298.15,
+    "boiling_point_k": 313.15,
+    "molar_mass": 165.07,
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Ruthenium_tetroxide",
+    "image_url": null,
+    "tags": [
+      "oksidans",
+      "eksplozivna",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "SF6",
+    "name": "Sulfur Hexafluoride",
+    "name_sr": "Sumpor Heksafluorid",
+    "composition": {
+      "S": 1,
+      "F": 6
+    },
+    "description": "Sumpor heksafluorid je najjači od svih gasovitih izolacionih medijuma, hemijski inertan, neotrovan, ali snažan gas staklene baste (23500 puta jači od CO2). Gusti gas koji peva duboko kao suprotnost helijumu.",
+    "uses": "Električne instalacije visokog napona (izolirani prekidači), medicinska dijagnostika (ultrazvuk kontrast), ispitivanje propustljivosti (lekovi za pluća).",
+    "structure_description": "Oktaedarska geometrija, sp3d2 S, svih 6 F u uglovima oktaedra",
+    "state_at_stp": "gas",
+    "color": "bezbojna",
+    "melting_point_k": 209.35,
+    "boiling_point_k": 209.55,
+    "molar_mass": 146.055,
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Sulfur_hexafluoride",
+    "image_url": null,
+    "tags": [
+      "izolator",
+      "gas_staklene_baste",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "SO2",
+    "name": "Sulfur Dioxide",
+    "name_sr": "Sumpor Dioksid",
+    "composition": {
+      "S": 1,
+      "O": 2
+    },
+    "description": "Sumpor dioksid je bezbojni, toksični gas sa oštrim mirisom koji nastaje sagorevanjem sumpora i sumpornih jedinjenja u fosilnim gorivima. Oksidacijom daje SO3 → H2SO4 (kisele kiše). Antimikrobno sredstvo u konzervisanju hrane (E220).",
+    "uses": "Konzervisanje hrane i vina (E220), beljenje papira i vune, premoč u Clausovim procesima, rashladni agens (istorijski), hemijska sinteza.",
+    "structure_description": "Savijeni molekul, ugao O-S-O ≈ 119°, S je u oksidacionom stepenu +4",
+    "state_at_stp": "gas",
+    "color": "bezbojna",
+    "melting_point_k": 200,
+    "boiling_point_k": 263.13,
+    "molar_mass": 64.058,
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Sulfur_dioxide",
+    "image_url": null,
+    "tags": [
+      "kisele_kise",
+      "gas",
+      "toksičan",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "SO3",
+    "name": "Sulfur Trioxide",
+    "name_sr": "Sumpor Trioksid",
+    "composition": {
+      "S": 1,
+      "O": 3
+    },
+    "description": "Kiseli oksid sumpora, intermedijer za H2SO4.",
+    "uses": "Kontakt proces, industrija kiselina.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Sulfur_trioxide",
+    "tags": [
+      "oksid",
+      "neorganska",
+      "skola"
+    ],
+    "school": true,
+    "school_level": "Srednji"
+  },
+  {
+    "formula": "Sb2O3",
+    "name": "Antimony(III) Oxide",
+    "name_sr": "Antimon(III) Oksid",
+    "composition": {
+      "Sb": 2,
+      "O": 3
+    },
+    "description": "Najpoznatiji oksid antimona.",
+    "uses": "Usporivači gorenja.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Antimony_trioxide",
+    "tags": [
+      "oksid",
+      "neorganska"
+    ],
+    "school": true,
+    "school_level": "Srednji"
+  },
+  {
+    "formula": "Sc2O3",
+    "name": "Scandium Oxide",
+    "name_sr": "Skandijum Oksid",
+    "composition": {
+      "Sc": 2,
+      "O": 3
+    },
+    "description": "Tipičan oksid skandijuma.",
+    "uses": "Specijalna keramika.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Scandium(III)_oxide",
+    "tags": [
+      "oksid",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "SiO2",
+    "name": "Silicon Dioxide",
+    "name_sr": "Silicijum Dioksid (Kvarc)",
+    "composition": {
+      "Si": 1,
+      "O": 2
+    },
+    "description": "Silicijum dioksid je najzastupljeniji mineral u Zemljinoj kori — kvarc, pesak, kremen. Visoka tačka topljenja, tvrda, hemijski inertna supstanca. Osnova stakla i silikonskih materijala. Amorfi SiO2 (silika gel) se koristi kao sušilo.",
+    "uses": "Staklo, keramika, elektronika (čip poluprovodnici), silika gel (sušilo), optička vlakna, betonski agregat, abrazivi.",
+    "structure_description": "Trodimenzionalna kovalentna mreža, svaki Si vezan za 4 O, svaki O za 2 Si (kvarc = heksagonalna rešetka)",
+    "state_at_stp": "solid",
+    "color": "bezbojna/bela",
+    "melting_point_k": 1996,
+    "boiling_point_k": 3223,
+    "molar_mass": 60.083,
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Silicon_dioxide",
+    "image_url": null,
+    "tags": [
+      "mineral",
+      "staklo",
+      "kvarc",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "Sm2O3",
+    "name": "Samarium Oxide",
+    "name_sr": "Samarijum Oksid",
+    "composition": {
+      "Sm": 2,
+      "O": 3
+    },
+    "description": "Tipičan oksid samarijuma.",
+    "uses": "Magnetni materijali.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Samarium(III)_oxide",
+    "tags": [
+      "oksid",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "SnO2",
+    "name": "Tin(IV) Oxide",
+    "name_sr": "Kalaj(IV) Oksid (Kasiterit)",
+    "composition": {
+      "Sn": 1,
+      "O": 2
+    },
+    "description": "Kalaj oksid je beli kristalni mineral (kasiterit — ruda kalaja). ITO (indijum-kalaj oksid) je providni provodnik esencijalan za ravne ekrane. SnO2 sam za sebe je n-tip poluprovodnik koji se koristi u senzorima gasova.",
+    "uses": "Providni provodnik (ITO u ekranima), senzori gasova (CO, CH4), optički premazi, keramički abrazivi, dekorativni premazi stakla.",
+    "structure_description": "Rutilna kristalna struktura, svaki Sn okružen sa 6 O oktaedarski",
+    "state_at_stp": "solid",
+    "color": "bela",
+    "melting_point_k": 1903.15,
+    "boiling_point_k": null,
+    "molar_mass": 150.71,
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Tin(IV)_oxide",
+    "image_url": null,
+    "tags": [
+      "poluprovodnik",
+      "mineral",
+      "senzor",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "SrCl2",
+    "name": "Strontium Chloride",
+    "name_sr": "Stroncijum Hlorid",
+    "composition": {
+      "Sr": 1,
+      "Cl": 2
+    },
+    "description": "Najpoznatija so stroncijuma.",
+    "uses": "Pirotehnika (crvena boja), hemijska sinteza.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Strontium_chloride",
+    "tags": [
+      "so",
+      "neorganska"
+    ],
+    "school": true,
+    "school_level": "Srednji"
+  },
+  {
+    "formula": "Ta2O5",
+    "name": "Tantalum Pentoxide",
+    "name_sr": "Tantal Pentoksid",
+    "composition": {
+      "Ta": 2,
+      "O": 5
+    },
+    "description": "Tipičan oksid tantala.",
+    "uses": "Elektronika (kondenzatori).",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Tantalum(V)_oxide",
+    "tags": [
+      "oksid",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "Tb4O7",
+    "name": "Terbium Oxide",
+    "name_sr": "Terbijum Oksid",
+    "composition": {
+      "Tb": 4,
+      "O": 7
+    },
+    "description": "Najpoznatiji oksid terbijuma.",
+    "uses": "Fosfori i optika.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Terbium(III,IV)_oxide",
+    "tags": [
+      "oksid",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "TcO2",
+    "name": "Technetium(IV) Oxide",
+    "name_sr": "Tehnecijum(IV) Oksid",
+    "composition": {
+      "Tc": 1,
+      "O": 2
+    },
+    "description": "Jedno od poznatih jedinjenja tehnecijuma.",
+    "uses": "Radiokemija.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Technetium(IV)_oxide",
+    "tags": [
+      "oksid",
+      "radioaktivna",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "TeO2",
+    "name": "Tellurium Dioxide",
+    "name_sr": "Telur Dioksid",
+    "composition": {
+      "Te": 1,
+      "O": 2
+    },
+    "description": "Najpoznatiji oksid telura.",
+    "uses": "Stakla i optika.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Tellurium_dioxide",
+    "tags": [
+      "oksid",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "ThO2",
+    "name": "Thorium Dioxide",
+    "name_sr": "Torijum Dioksid",
+    "composition": {
+      "Th": 1,
+      "O": 2
+    },
+    "description": "Najpoznatiji oksid torijuma.",
+    "uses": "Keramika visoke temperature, nuklearna tehnologija.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Thorium_dioxide",
+    "tags": [
+      "oksid",
+      "radioaktivna",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "TiO2",
+    "name": "Titanium Dioxide",
+    "name_sr": "Titanijum Dioksid",
+    "composition": {
+      "Ti": 1,
+      "O": 2
+    },
+    "description": "Titanijum dioksid je najzastupljeniji beli pigment koji se koristi u industriji boja, plastike i papira. Veoma visok indeks prelamanja, daje jarko belinu. Fotokatalizator koji se koristi za razgradnju organskih zagadjivača pod UV svetlom.",
+    "uses": "Beli pigment (60% svetske potrošnje titanijuma), UV filter u kremama za sunčanje, fotokataliza, keramika, plastika, papir.",
+    "structure_description": "Rutilna, anatas ili brukit kristalna struktura, svaki Ti okružen sa 6 O",
+    "state_at_stp": "solid",
+    "color": "bela",
+    "melting_point_k": 2116,
+    "boiling_point_k": 3245,
+    "molar_mass": 79.866,
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Titanium_dioxide",
+    "image_url": null,
+    "tags": [
+      "pigment",
+      "UV filter",
+      "fotokataliza",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "TlCl",
+    "name": "Thallium(I) Chloride",
+    "name_sr": "Talijum(I) Hlorid",
+    "composition": {
+      "Tl": 1,
+      "Cl": 1
+    },
+    "description": "Tipična so talijuma.",
+    "uses": "Specijalna optika.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Thallium(I)_chloride",
+    "tags": [
+      "so",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "Tm2O3",
+    "name": "Thulium Oxide",
+    "name_sr": "Tulijum Oksid",
+    "composition": {
+      "Tm": 2,
+      "O": 3
+    },
+    "description": "Tipičan oksid tulijuma.",
+    "uses": "Laseri.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Thulium(III)_oxide",
+    "tags": [
+      "oksid",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "UO2",
+    "name": "Uranium Dioxide",
+    "name_sr": "Uranijum Dioksid",
+    "composition": {
+      "U": 1,
+      "O": 2
+    },
+    "description": "Najpoznatiji oksid uranijuma.",
+    "uses": "Nuklearno gorivo.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Uranium_dioxide",
+    "tags": [
+      "oksid",
+      "radioaktivna",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "V2O5",
+    "name": "Vanadium Pentoxide",
+    "name_sr": "Vanadijum Pentoksid",
+    "composition": {
+      "V": 2,
+      "O": 5
+    },
+    "description": "Vanadijum pentoksid je žuto-narandžasti oksid vanadijuma u oksidacionom stepenu +5. Ključni katalizator u industrijskoj sintezi H2SO4 Kontakt procesom (SO2 → SO3). Poluprovodnik i termohromni materijal.",
+    "uses": "Katalizator u sintezi H2SO4 (Kontakt proces), termohromni materijali (menjaju provodnost sa temperaturom), baterije (vanadijum redoks baterija).",
+    "structure_description": "Slojevita ortorombska struktura, V u trigonalnoj bipiramidalnoj koordinaciji",
+    "state_at_stp": "solid",
+    "color": "žuta do narandžasta",
+    "melting_point_k": 963,
+    "boiling_point_k": 1913,
+    "molar_mass": 181.88,
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Vanadium(V)_oxide",
+    "image_url": null,
+    "tags": [
+      "katalizator",
+      "H2SO4",
+      "termohromni",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "WO3",
+    "name": "Tungsten Trioxide",
+    "name_sr": "Volfram Trioksid",
+    "composition": {
+      "W": 1,
+      "O": 3
+    },
+    "description": "Volfram trioksid je žuti do zeleni prašak kiselačkog oksida. Koristi se u elektrohromnim uređajima (windows koji menjaju boju) i katalizatorima za petrohemijsku industriju. W je u oksidacionom stepenu +6.",
+    "uses": "Elektrohromni premazi (pametna stakla), katalizatori za desumporavanje u rafinisanju nafte (WO3/Al2O3), pigmenti.",
+    "structure_description": "Deformisana ReO3 tip perovskitne strukture, distortovana oktaedra WO6",
+    "state_at_stp": "solid",
+    "color": "žuta do zelena",
+    "melting_point_k": 1745,
+    "boiling_point_k": null,
+    "molar_mass": 231.838,
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Tungsten(VI)_oxide",
+    "image_url": null,
+    "tags": [
+      "elektrohromni",
+      "katalizator",
+      "oksid",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "XeF2",
+    "name": "Xenon Difluoride",
+    "name_sr": "Ksenon Difluorid",
+    "composition": {
+      "Xe": 1,
+      "F": 2
+    },
+    "description": "Ksenon difluorid je stabilno jedinjenje plemenitog gasa ksenona. Beli kristalni čvrst jaki fluorinirajući agens. Jedan od prvih poznatih jedinjenja plemenitih gasova. Reaguje sa vodom sporije od KrF2.",
+    "uses": "Fluorinisanje organskih jedinjenja, sinteza XeF4 i XeF6, prouzetavajuće u hemijskim istraživanjima, reaktivni oksidans.",
+    "structure_description": "Linearni F-Xe-F, sp3d hibridizacija, 3 ekvatorijalna para elektrona u trigonanoj bipiramidalnoj osnovi",
+    "state_at_stp": "solid",
+    "color": "bela",
+    "melting_point_k": 402.15,
+    "boiling_point_k": 387.15,
+    "molar_mass": 169.29,
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Xenon_difluoride",
+    "image_url": null,
+    "tags": [
+      "plemeniti gas",
+      "halogenidum",
+      "fluorinisanje",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "XeF4",
+    "name": "Xenon Tetrafluoride",
+    "name_sr": "Ksenon Tetrafluorid",
+    "composition": {
+      "Xe": 1,
+      "F": 4
+    },
+    "description": "Ksenon tetrafluorid je kvadratno-ravni, beli kristalni čvrst materijal. Sintetizovan 1962, bio jedan od prvih jedinjenja plemenitih gasova sa komplikovanom geometrijom. Snažan oksidans i fluorinirajući agens.",
+    "uses": "Hemijska istraživanja, fluorinisanje, sinteza ksenonovih jedinjenja, studije reaktivnosti plemenitih gasova.",
+    "structure_description": "Kvadratno-ravna geometrija (square planar), AX4E2 molekul po VSEPR-u, 2 para slobodnih elektrona aksijalno",
+    "state_at_stp": "solid",
+    "color": "bela",
+    "melting_point_k": 390.25,
+    "boiling_point_k": 388.15,
+    "molar_mass": 207.29,
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Xenon_tetrafluoride",
+    "image_url": null,
+    "tags": [
+      "plemeniti gas",
+      "halogenidum",
+      "oksidans",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "XeF6",
+    "name": "Xenon Hexafluoride",
+    "name_sr": "Ksenon Heksafluorid",
+    "composition": {
+      "Xe": 1,
+      "F": 6
+    },
+    "description": "Ksenon heksafluorid je visoko reaktivni oksidans, jači od XeF2 i XeF4. Beli kristalni čvrst materijal. Hidrolizuje se burno sa vodom. Najviši fluorid ksenona. Deformisana oktaedarska geometrija zbog slobodnog para elektrona.",
+    "uses": "Hemijska istraživanja, sinteza XeOF4 i XeO2F2, studije visokih oksidacionih stanja plemenitih gasova.",
+    "structure_description": "Deformisana oktaedarska geometrija (AX6E1 po VSEPR-u), slobodan par uzrokuje asimetriju",
+    "state_at_stp": "solid",
+    "color": "bela",
+    "melting_point_k": 322.65,
+    "boiling_point_k": 348.15,
+    "molar_mass": 245.29,
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Xenon_hexafluoride",
+    "image_url": null,
+    "tags": [
+      "plemeniti gas",
+      "halogenidum",
+      "oksidans",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "XeO3",
+    "name": "Xenon Trioxide",
+    "name_sr": "Ksenon Trioksid",
+    "composition": {
+      "Xe": 1,
+      "O": 3
+    },
+    "description": "Ksenon trioksid je beli kristalni čvrsti eksplozivni oksidans. Veoma nestabilan u čvrstom stanju — može eksplodirati pri kontaktu. Nastaje hidrolizom XeF4 ili XeF6. Jak oksidans u vodenim rastvorima.",
+    "uses": "Hemijska istraživanja, oksidacija u vodenim rastvorima, intermedijer u sintezi ksenonata (ksenon-kiselina H4XeO6).",
+    "structure_description": "Trigono-piramidalna geometrija, slobodan par na Xe, ugao O-Xe-O ≈ 103°",
+    "state_at_stp": "solid",
+    "color": "bela",
+    "melting_point_k": 298.15,
+    "boiling_point_k": null,
+    "molar_mass": 195.29,
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Xenon_trioxide",
+    "image_url": null,
+    "tags": [
+      "plemeniti gas",
+      "eksplozivna",
+      "oksidans",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "Y2O3",
+    "name": "Yttrium Oxide",
+    "name_sr": "Itrijum Oksid",
+    "composition": {
+      "Y": 2,
+      "O": 3
+    },
+    "description": "Tipičan oksid itrijuma.",
+    "uses": "Keramika i fosfori.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Yttrium_oxide",
+    "tags": [
+      "oksid",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "Yb2O3",
+    "name": "Ytterbium Oxide",
+    "name_sr": "Iterbijum Oksid",
+    "composition": {
+      "Yb": 2,
+      "O": 3
+    },
+    "description": "Tipičan oksid iterbijuma.",
+    "uses": "Specijalna optika.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Ytterbium(III)_oxide",
+    "tags": [
+      "oksid",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "Zn(OH)2",
+    "name": "Zinc Hydroxide",
+    "name_sr": "Cink Hidroksid",
+    "composition": {
+      "Zn": 1,
+      "O": 2,
+      "H": 2
+    },
+    "description": "Amfoterno jedinjenje cinka.",
+    "uses": "Analitička hemija.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Zinc_hydroxide",
+    "tags": [
+      "amfoteran",
+      "neorganska"
+    ],
+    "school": true,
+    "school_level": "Srednji"
+  },
+  {
+    "formula": "ZnO",
+    "name": "Zinc Oxide",
+    "name_sr": "Cink Oksid",
+    "composition": {
+      "Zn": 1,
+      "O": 1
+    },
+    "description": "Cink oksid je beli prah koji se koristi kao UV filter u kremama za sunčanje i lekovima za kožu (cinkov mastilac). Amfoterski oksid — reaguje i sa kiselinama i sa bazama. Poluprovodnik za UV/vidljivo svetlo i piezoelektrični materijal.",
+    "uses": "Krema za sunčanje (UV filter), mastilac za kožu (antiseptik), guma industrija (vulkanizacija), keramika, LED, poluprovodnici.",
+    "structure_description": "Vurtzitna kristalna struktura (ZnS tip), svaki Zn koordinisan sa 4 O u tetraedru",
+    "state_at_stp": "solid",
+    "color": "bela",
+    "melting_point_k": 2248,
+    "boiling_point_k": null,
+    "molar_mass": 81.38,
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Zinc_oxide",
+    "image_url": null,
+    "tags": [
+      "poluprovodnik",
+      "UV filter",
+      "lek",
+      "neorganska"
+    ],
+    "school": false,
+    "school_level": "Visi nivoi"
+  },
+  {
+    "formula": "ZrO2",
+    "name": "Zirconium Dioxide",
+    "name_sr": "Cirkonijum Dioksid",
+    "composition": {
+      "Zr": 1,
+      "O": 2
+    },
+    "description": "Najpoznatiji oksid cirkonijuma.",
+    "uses": "Keramika, stomatologija.",
+    "confidence_level": "confirmed",
+    "confidence_source": "experimental",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Zirconium_dioxide",
+    "tags": [
+      "oksid",
+      "neorganska"
+    ],
+    "school": true,
+    "school_level": "Srednji"
+  }
+]
