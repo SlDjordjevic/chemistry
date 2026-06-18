@@ -10,6 +10,48 @@ Web aplikacija za interaktivno istraživanje periodnog sistema i step-by-step ko
 | Baza      | PostgreSQL 14+ (JSONB GIN indeks)            |
 | Frontend  | React 18 + Vite + React Router               |
 
+## Kratak opis komponenti
+
+### 1) Baza podataka (`db/` + `data/`)
+- **Engine:** PostgreSQL 14+
+- **Schema:** `db/schema.sql` (tabele `elements`, `compounds`, `compound_images`)
+- **Indeksi:** `db/indexes.sql` (ukljucujuci JSONB/GiN za brze upite nad `composition`)
+- **Seed podaci:** `db/seed.py` + `data/elements.json` i `data/compounds.json`
+- **Svrha:** centralni izvor podataka o elementima i jedinjenjima koje koriste API i frontend.
+
+### 2) Backend API (`backend/`)
+- **Framework:** FastAPI (`backend/main.py`)
+- **DB pristup:** `psycopg2` preko `backend/app/db/connection.py`
+- **Slojevi:**
+  - `backend/app/routes/` - HTTP rute (`/elements`, `/compounds`, `/reactions`)
+  - `backend/app/repositories/` - native SQL upiti
+  - `backend/app/schemas/` - Pydantic modeli
+- **Svrha:** poslovna logika za pretragu i kombinovanje jedinjenja, i izlaganje podataka frontend-u.
+
+### 3) Frontend aplikacija (`frontend/`)
+- **Framework:** React + Vite
+- **Routing:** React Router (`src/App.jsx`)
+- **API klijent:** `src/utils/api.js` (koristi `VITE_API_URL`)
+- **Glavne stranice:**
+  - `PeriodicTablePage.jsx` - periodni sistem
+  - `CompoundSearchPage.jsx` - pretraga jedinjenja
+  - `CompoundDetailPage.jsx` - detalji jedinjenja
+- **Svrha:** korisnicki interfejs za istrazivanje elemenata i pravljenje jedinjenja kroz wizard.
+
+## Deploy komponenti (serveri)
+
+### Frontend server
+- U projektu postoji `frontend/vercel.json`, sto pokazuje da je frontend pripremljen za **Vercel** (SPA rewrite na `index.html`).
+- Produkcioni build se generise komandom `npm run build` u `frontend/`.
+
+### Backend server
+- Backend je FastAPI aplikacija i pokrece se preko `uvicorn` (`uvicorn main:app --reload --port 8000`).
+- U repozitorijumu trenutno nema posebnog deploy-manifesta za backend (npr. `Dockerfile`, `render.yaml`, `Procfile`), pa backend moze da se hostuje na standardnim Python serverima (VM, PaaS, container) uz isti entrypoint.
+
+### Database server
+- Aplikacija koristi PostgreSQL.
+- U konfiguraciji je predvidjen eksterni PostgreSQL endpoint (Neon), pa baza moze da bude odvojena kao managed DB servis.
+
 ---
 
 ## Pokretanje
